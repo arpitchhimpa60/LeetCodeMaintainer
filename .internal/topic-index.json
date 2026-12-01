@@ -18,7 +18,8 @@
     "leetcode/0103-binary-tree-zigzag-level-order-traversal",
     "leetcode/0107-binary-tree-level-order-traversal-ii",
     "leetcode/0501-find-mode-in-binary-search-tree",
-    "leetcode/0653-two-sum-iv-input-is-a-bst"
+    "leetcode/0653-two-sum-iv-input-is-a-bst",
+    "leetcode/1008-construct-binary-search-tree-from-preorder-traversal"
   ],
   "Breadth-First Search": [
     "leetcode/0102-binary-tree-level-order-traversal",
@@ -38,7 +39,8 @@
     "leetcode/0103-binary-tree-zigzag-level-order-traversal",
     "leetcode/0107-binary-tree-level-order-traversal-ii",
     "leetcode/0501-find-mode-in-binary-search-tree",
-    "leetcode/0653-two-sum-iv-input-is-a-bst"
+    "leetcode/0653-two-sum-iv-input-is-a-bst",
+    "leetcode/1008-construct-binary-search-tree-from-preorder-traversal"
   ],
   "Array": [
     "leetcode/0948-bag-of-tokens",
@@ -57,7 +59,8 @@
     "leetcode/0238-product-of-array-except-self",
     "leetcode/0300-longest-increasing-subsequence",
     "leetcode/1254-number-of-closed-islands",
-    "leetcode/0994-rotting-oranges"
+    "leetcode/0994-rotting-oranges",
+    "leetcode/1008-construct-binary-search-tree-from-preorder-traversal"
   ],
   "Two Pointers": [
     "leetcode/0948-bag-of-tokens",
@@ -100,7 +103,8 @@
   ],
   "Binary Search Tree": [
     "leetcode/0501-find-mode-in-binary-search-tree",
-    "leetcode/0653-two-sum-iv-input-is-a-bst"
+    "leetcode/0653-two-sum-iv-input-is-a-bst",
+    "leetcode/1008-construct-binary-search-tree-from-preorder-traversal"
   ],
   "Counting Sort": [
     "leetcode/1833-maximum-ice-cream-bars"
@@ -154,5 +158,11 @@
   ],
   "Longest Increasing Subsequence": [
     "leetcode/0300-longest-increasing-subsequence"
+  ],
+  "Stack": [
+    "leetcode/1008-construct-binary-search-tree-from-preorder-traversal"
+  ],
+  "Monotonic Stack": [
+    "leetcode/1008-construct-binary-search-tree-from-preorder-traversal"
   ]
 }

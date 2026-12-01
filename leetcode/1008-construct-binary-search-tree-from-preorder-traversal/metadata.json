@@ -1,0 +1,25 @@
+{
+  "platform": "leetcode",
+  "problemId": "1050",
+  "frontendId": "1008",
+  "title": "Construct Binary Search Tree from Preorder Traversal",
+  "slug": "construct-binary-search-tree-from-preorder-traversal",
+  "difficulty": "Medium",
+  "topics": [
+    "Array",
+    "Stack",
+    "Tree",
+    "Binary Search Tree",
+    "Monotonic Stack",
+    "Binary Tree"
+  ],
+  "companyTags": [],
+  "language": "python3",
+  "runtime": "0 ms",
+  "memory": "19.1 MB",
+  "submissionId": "2207363855",
+  "acceptedAt": "2026-12-01T17:17:01.387Z",
+  "updatedAt": "2026-12-01T17:17:02.880Z",
+  "url": "https://leetcode.com/problems/construct-binary-search-tree-from-preorder-traversal/",
+  "version": 1
+}

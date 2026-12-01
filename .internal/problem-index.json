@@ -421,5 +421,22 @@
     ],
     "language": "python3",
     "acceptedAt": "2026-12-01T16:56:35.767Z"
+  },
+  {
+    "folderId": "leetcode/1008-construct-binary-search-tree-from-preorder-traversal",
+    "frontendId": "1008",
+    "title": "Construct Binary Search Tree from Preorder Traversal",
+    "slug": "construct-binary-search-tree-from-preorder-traversal",
+    "difficulty": "Medium",
+    "topics": [
+      "Array",
+      "Stack",
+      "Tree",
+      "Binary Search Tree",
+      "Monotonic Stack",
+      "Binary Tree"
+    ],
+    "language": "python3",
+    "acceptedAt": "2026-12-01T17:17:01.387Z"
   }
 ]

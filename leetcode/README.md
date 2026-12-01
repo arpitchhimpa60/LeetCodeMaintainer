@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-**29** problems solved — 8 Easy · 21 Medium · 0 Hard
+**30** problems solved — 8 Easy · 22 Medium · 0 Hard
 
 ## Contents
 
@@ -35,6 +35,7 @@
 | 0841 | [Keys and Rooms](0841-keys-and-rooms/README.md) | Medium | Depth-First Search, Breadth-First Search, Graph Theory |
 | 0948 | [Bag of Tokens](0948-bag-of-tokens/README.md) | Medium | Array, Two Pointers, Greedy, Sorting |
 | 0994 | [Rotting Oranges](0994-rotting-oranges/README.md) | Medium | Array, Breadth-First Search, Matrix |
+| 1008 | [Construct Binary Search Tree from Preorder Traversal](1008-construct-binary-search-tree-from-preorder-traversal/README.md) | Medium | Array, Stack, Tree, Binary Search Tree, Monotonic Stack, Binary Tree |
 | 1254 | [Number of Closed Islands](1254-number-of-closed-islands/README.md) | Medium | Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix |
 | 1338 | [Reduce Array Size to The Half](1338-reduce-array-size-to-the-half/README.md) | Medium | Array, Hash Table, Greedy, Sorting, Heap (Priority Queue) |
 | 1351 | [Count Negative Numbers in a Sorted Matrix](1351-count-negative-numbers-in-a-sorted-matrix/README.md) | Easy | Array, Binary Search, Matrix |
@@ -59,7 +60,7 @@
 | 1351 | [Count Negative Numbers in a Sorted Matrix](1351-count-negative-numbers-in-a-sorted-matrix/README.md) | Array, Binary Search, Matrix |
 | 1971 | [Find if Path Exists in Graph](1971-find-if-path-exists-in-graph/README.md) | Depth-First Search, Breadth-First Search, Union-Find, Graph Theory |
 
-### Medium (21)
+### Medium (22)
 
 | # | Title | Topics |
 | --- | --- | --- |
@@ -78,6 +79,7 @@
 | 0841 | [Keys and Rooms](0841-keys-and-rooms/README.md) | Depth-First Search, Breadth-First Search, Graph Theory |
 | 0948 | [Bag of Tokens](0948-bag-of-tokens/README.md) | Array, Two Pointers, Greedy, Sorting |
 | 0994 | [Rotting Oranges](0994-rotting-oranges/README.md) | Array, Breadth-First Search, Matrix |
+| 1008 | [Construct Binary Search Tree from Preorder Traversal](1008-construct-binary-search-tree-from-preorder-traversal/README.md) | Array, Stack, Tree, Binary Search Tree, Monotonic Stack, Binary Tree |
 | 1254 | [Number of Closed Islands](1254-number-of-closed-islands/README.md) | Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix |
 | 1338 | [Reduce Array Size to The Half](1338-reduce-array-size-to-the-half/README.md) | Array, Hash Table, Greedy, Sorting, Heap (Priority Queue) |
 | 1833 | [Maximum Ice Cream Bars](1833-maximum-ice-cream-bars/README.md) | Array, Greedy, Sorting, Counting Sort |
@@ -92,7 +94,7 @@ _No problems solved yet._
 ## By Topic
 
 <details>
-<summary>Array (17)</summary>
+<summary>Array (18)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -106,6 +108,7 @@ _No problems solved yet._
 | 0746 | [Min Cost Climbing Stairs](0746-min-cost-climbing-stairs/README.md) | Easy |
 | 0948 | [Bag of Tokens](0948-bag-of-tokens/README.md) | Medium |
 | 0994 | [Rotting Oranges](0994-rotting-oranges/README.md) | Medium |
+| 1008 | [Construct Binary Search Tree from Preorder Traversal](1008-construct-binary-search-tree-from-preorder-traversal/README.md) | Medium |
 | 1254 | [Number of Closed Islands](1254-number-of-closed-islands/README.md) | Medium |
 | 1338 | [Reduce Array Size to The Half](1338-reduce-array-size-to-the-half/README.md) | Medium |
 | 1351 | [Count Negative Numbers in a Sorted Matrix](1351-count-negative-numbers-in-a-sorted-matrix/README.md) | Easy |
@@ -127,17 +130,18 @@ _No problems solved yet._
 </details>
 
 <details>
-<summary>Binary Search Tree (2)</summary>
+<summary>Binary Search Tree (3)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
 | 0501 | [Find Mode in Binary Search Tree](0501-find-mode-in-binary-search-tree/README.md) | Easy |
 | 0653 | [Two Sum IV - Input is a BST](0653-two-sum-iv-input-is-a-bst/README.md) | Easy |
+| 1008 | [Construct Binary Search Tree from Preorder Traversal](1008-construct-binary-search-tree-from-preorder-traversal/README.md) | Medium |
 
 </details>
 
 <details>
-<summary>Binary Tree (5)</summary>
+<summary>Binary Tree (6)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -146,6 +150,7 @@ _No problems solved yet._
 | 0107 | [Binary Tree Level Order Traversal II](0107-binary-tree-level-order-traversal-ii/README.md) | Medium |
 | 0501 | [Find Mode in Binary Search Tree](0501-find-mode-in-binary-search-tree/README.md) | Easy |
 | 0653 | [Two Sum IV - Input is a BST](0653-two-sum-iv-input-is-a-bst/README.md) | Easy |
+| 1008 | [Construct Binary Search Tree from Preorder Traversal](1008-construct-binary-search-tree-from-preorder-traversal/README.md) | Medium |
 
 </details>
 
@@ -332,6 +337,15 @@ _No problems solved yet._
 </details>
 
 <details>
+<summary>Monotonic Stack (1)</summary>
+
+| # | Title | Difficulty |
+| --- | --- | --- |
+| 1008 | [Construct Binary Search Tree from Preorder Traversal](1008-construct-binary-search-tree-from-preorder-traversal/README.md) | Medium |
+
+</details>
+
+<details>
 <summary>Prefix Sum (1)</summary>
 
 | # | Title | Difficulty |
@@ -357,6 +371,15 @@ _No problems solved yet._
 </details>
 
 <details>
+<summary>Stack (1)</summary>
+
+| # | Title | Difficulty |
+| --- | --- | --- |
+| 1008 | [Construct Binary Search Tree from Preorder Traversal](1008-construct-binary-search-tree-from-preorder-traversal/README.md) | Medium |
+
+</details>
+
+<details>
 <summary>String (4)</summary>
 
 | # | Title | Difficulty |
@@ -369,7 +392,7 @@ _No problems solved yet._
 </details>
 
 <details>
-<summary>Tree (5)</summary>
+<summary>Tree (6)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -378,6 +401,7 @@ _No problems solved yet._
 | 0107 | [Binary Tree Level Order Traversal II](0107-binary-tree-level-order-traversal-ii/README.md) | Medium |
 | 0501 | [Find Mode in Binary Search Tree](0501-find-mode-in-binary-search-tree/README.md) | Easy |
 | 0653 | [Two Sum IV - Input is a BST](0653-two-sum-iv-input-is-a-bst/README.md) | Easy |
+| 1008 | [Construct Binary Search Tree from Preorder Traversal](1008-construct-binary-search-tree-from-preorder-traversal/README.md) | Medium |
 
 </details>
 
@@ -406,7 +430,7 @@ _No problems solved yet._
 ## By Language
 
 <details>
-<summary>python3 (29)</summary>
+<summary>python3 (30)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -431,6 +455,7 @@ _No problems solved yet._
 | 0841 | [Keys and Rooms](0841-keys-and-rooms/README.md) | Medium |
 | 0948 | [Bag of Tokens](0948-bag-of-tokens/README.md) | Medium |
 | 0994 | [Rotting Oranges](0994-rotting-oranges/README.md) | Medium |
+| 1008 | [Construct Binary Search Tree from Preorder Traversal](1008-construct-binary-search-tree-from-preorder-traversal/README.md) | Medium |
 | 1254 | [Number of Closed Islands](1254-number-of-closed-islands/README.md) | Medium |
 | 1338 | [Reduce Array Size to The Half](1338-reduce-array-size-to-the-half/README.md) | Medium |
 | 1351 | [Count Negative Numbers in a Sorted Matrix](1351-count-negative-numbers-in-a-sorted-matrix/README.md) | Easy |
@@ -446,6 +471,7 @@ _No problems solved yet._
 
 | # | Title | Difficulty | Solved On |
 | --- | --- | --- | --- |
+| 1008 | [Construct Binary Search Tree from Preorder Traversal](1008-construct-binary-search-tree-from-preorder-traversal/README.md) | Medium | 2026-12-01 |
 | 0653 | [Two Sum IV - Input is a BST](0653-two-sum-iv-input-is-a-bst/README.md) | Easy | 2026-12-01 |
 | 0994 | [Rotting Oranges](0994-rotting-oranges/README.md) | Medium | 2026-11-24 |
 | 1254 | [Number of Closed Islands](1254-number-of-closed-islands/README.md) | Medium | 2026-11-23 |
@@ -460,4 +486,3 @@ _No problems solved yet._
 | 0841 | [Keys and Rooms](0841-keys-and-rooms/README.md) | Medium | 2026-10-29 |
 | 0733 | [Flood Fill](0733-flood-fill/README.md) | Easy | 2026-10-29 |
 | 1971 | [Find if Path Exists in Graph](1971-find-if-path-exists-in-graph/README.md) | Easy | 2026-10-29 |
-| 1351 | [Count Negative Numbers in a Sorted Matrix](1351-count-negative-numbers-in-a-sorted-matrix/README.md) | Easy | 2026-10-29 |
