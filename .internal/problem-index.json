@@ -403,5 +403,23 @@
     ],
     "language": "python3",
     "acceptedAt": "2026-11-24T09:52:00.324Z"
+  },
+  {
+    "folderId": "leetcode/0653-two-sum-iv-input-is-a-bst",
+    "frontendId": "653",
+    "title": "Two Sum IV - Input is a BST",
+    "slug": "two-sum-iv-input-is-a-bst",
+    "difficulty": "Easy",
+    "topics": [
+      "Hash Table",
+      "Two Pointers",
+      "Tree",
+      "Depth-First Search",
+      "Breadth-First Search",
+      "Binary Search Tree",
+      "Binary Tree"
+    ],
+    "language": "python3",
+    "acceptedAt": "2026-12-01T16:56:35.767Z"
   }
 ]

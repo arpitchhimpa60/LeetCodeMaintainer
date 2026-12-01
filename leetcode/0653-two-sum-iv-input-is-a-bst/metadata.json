@@ -1,0 +1,26 @@
+{
+  "platform": "leetcode",
+  "problemId": "653",
+  "frontendId": "653",
+  "title": "Two Sum IV - Input is a BST",
+  "slug": "two-sum-iv-input-is-a-bst",
+  "difficulty": "Easy",
+  "topics": [
+    "Hash Table",
+    "Two Pointers",
+    "Tree",
+    "Depth-First Search",
+    "Breadth-First Search",
+    "Binary Search Tree",
+    "Binary Tree"
+  ],
+  "companyTags": [],
+  "language": "python3",
+  "runtime": "11 ms",
+  "memory": "22.1 MB",
+  "submissionId": "2207346682",
+  "acceptedAt": "2026-12-01T16:56:35.767Z",
+  "updatedAt": "2026-12-01T16:56:37.024Z",
+  "url": "https://leetcode.com/problems/two-sum-iv-input-is-a-bst/",
+  "version": 1
+}
