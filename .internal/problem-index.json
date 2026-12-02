@@ -469,5 +469,19 @@
     ],
     "language": "python3",
     "acceptedAt": "2026-12-02T05:35:27.417Z"
+  },
+  {
+    "folderId": "leetcode/1962-remove-stones-to-minimize-the-total",
+    "frontendId": "1962",
+    "title": "Remove Stones to Minimize the Total",
+    "slug": "remove-stones-to-minimize-the-total",
+    "difficulty": "Medium",
+    "topics": [
+      "Array",
+      "Greedy",
+      "Heap (Priority Queue)"
+    ],
+    "language": "python3",
+    "acceptedAt": "2026-12-02T06:12:26.035Z"
   }
 ]

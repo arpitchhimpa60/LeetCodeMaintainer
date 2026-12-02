@@ -1,0 +1,22 @@
+{
+  "platform": "leetcode",
+  "problemId": "2094",
+  "frontendId": "1962",
+  "title": "Remove Stones to Minimize the Total",
+  "slug": "remove-stones-to-minimize-the-total",
+  "difficulty": "Medium",
+  "topics": [
+    "Array",
+    "Greedy",
+    "Heap (Priority Queue)"
+  ],
+  "companyTags": [],
+  "language": "python3",
+  "runtime": "622 ms",
+  "memory": "33.9 MB",
+  "submissionId": "2207678426",
+  "acceptedAt": "2026-12-02T06:12:26.035Z",
+  "updatedAt": "2026-12-02T06:12:27.206Z",
+  "url": "https://leetcode.com/problems/remove-stones-to-minimize-the-total/",
+  "version": 1
+}
