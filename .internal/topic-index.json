@@ -20,7 +20,8 @@
     "leetcode/0501-find-mode-in-binary-search-tree",
     "leetcode/0653-two-sum-iv-input-is-a-bst",
     "leetcode/1008-construct-binary-search-tree-from-preorder-traversal",
-    "leetcode/0543-diameter-of-binary-tree"
+    "leetcode/0543-diameter-of-binary-tree",
+    "leetcode/0236-lowest-common-ancestor-of-a-binary-tree"
   ],
   "Breadth-First Search": [
     "leetcode/0102-binary-tree-level-order-traversal",
@@ -42,7 +43,8 @@
     "leetcode/0501-find-mode-in-binary-search-tree",
     "leetcode/0653-two-sum-iv-input-is-a-bst",
     "leetcode/1008-construct-binary-search-tree-from-preorder-traversal",
-    "leetcode/0543-diameter-of-binary-tree"
+    "leetcode/0543-diameter-of-binary-tree",
+    "leetcode/0236-lowest-common-ancestor-of-a-binary-tree"
   ],
   "Array": [
     "leetcode/0948-bag-of-tokens",
@@ -102,7 +104,8 @@
     "leetcode/0200-number-of-islands",
     "leetcode/1254-number-of-closed-islands",
     "leetcode/0653-two-sum-iv-input-is-a-bst",
-    "leetcode/0543-diameter-of-binary-tree"
+    "leetcode/0543-diameter-of-binary-tree",
+    "leetcode/0236-lowest-common-ancestor-of-a-binary-tree"
   ],
   "Binary Search Tree": [
     "leetcode/0501-find-mode-in-binary-search-tree",
@@ -170,5 +173,11 @@
   ],
   "DP on Trees": [
     "leetcode/0543-diameter-of-binary-tree"
+  ],
+  "Binary Lifting": [
+    "leetcode/0236-lowest-common-ancestor-of-a-binary-tree"
+  ],
+  "Lowest Common Ancestor": [
+    "leetcode/0236-lowest-common-ancestor-of-a-binary-tree"
   ]
 }
