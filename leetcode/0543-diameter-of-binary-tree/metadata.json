@@ -1,0 +1,23 @@
+{
+  "platform": "leetcode",
+  "problemId": "543",
+  "frontendId": "543",
+  "title": "Diameter of Binary Tree",
+  "slug": "diameter-of-binary-tree",
+  "difficulty": "Easy",
+  "topics": [
+    "Tree",
+    "Depth-First Search",
+    "Binary Tree",
+    "DP on Trees"
+  ],
+  "companyTags": [],
+  "language": "python3",
+  "runtime": "5 ms",
+  "memory": "21.8 MB",
+  "submissionId": "2207637191",
+  "acceptedAt": "2026-12-02T05:10:19.955Z",
+  "updatedAt": "2026-12-02T05:10:21.714Z",
+  "url": "https://leetcode.com/problems/diameter-of-binary-tree/",
+  "version": 1
+}

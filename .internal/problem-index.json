@@ -438,5 +438,20 @@
     ],
     "language": "python3",
     "acceptedAt": "2026-12-01T17:17:01.387Z"
+  },
+  {
+    "folderId": "leetcode/0543-diameter-of-binary-tree",
+    "frontendId": "543",
+    "title": "Diameter of Binary Tree",
+    "slug": "diameter-of-binary-tree",
+    "difficulty": "Easy",
+    "topics": [
+      "Tree",
+      "Depth-First Search",
+      "Binary Tree",
+      "DP on Trees"
+    ],
+    "language": "python3",
+    "acceptedAt": "2026-12-02T05:10:19.955Z"
   }
 ]

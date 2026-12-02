@@ -29,6 +29,7 @@
     "leetcode/1254-number-of-closed-islands",
     "leetcode/0994-rotting-oranges",
     "leetcode/0653-two-sum-iv-input-is-a-bst",
-    "leetcode/1008-construct-binary-search-tree-from-preorder-traversal"
+    "leetcode/1008-construct-binary-search-tree-from-preorder-traversal",
+    "leetcode/0543-diameter-of-binary-tree"
   ]
 }
