@@ -483,5 +483,21 @@
     ],
     "language": "python3",
     "acceptedAt": "2026-12-02T06:12:26.035Z"
+  },
+  {
+    "folderId": "leetcode/0295-find-median-from-data-stream",
+    "frontendId": "295",
+    "title": "Find Median from Data Stream",
+    "slug": "find-median-from-data-stream",
+    "difficulty": "Hard",
+    "topics": [
+      "Two Pointers",
+      "Design",
+      "Sorting",
+      "Heap (Priority Queue)",
+      "Data Stream"
+    ],
+    "language": "python3",
+    "acceptedAt": "2026-12-02T06:56:24.626Z"
   }
 ]

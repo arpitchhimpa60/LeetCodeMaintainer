@@ -70,7 +70,8 @@
   "Two Pointers": [
     "leetcode/0948-bag-of-tokens",
     "leetcode/1877-minimize-maximum-pair-sum-in-array",
-    "leetcode/0653-two-sum-iv-input-is-a-bst"
+    "leetcode/0653-two-sum-iv-input-is-a-bst",
+    "leetcode/0295-find-median-from-data-stream"
   ],
   "Greedy": [
     "leetcode/0948-bag-of-tokens",
@@ -90,7 +91,8 @@
     "leetcode/0451-sort-characters-by-frequency",
     "leetcode/1338-reduce-array-size-to-the-half",
     "leetcode/2279-maximum-bags-with-full-capacity-of-rocks",
-    "leetcode/0242-valid-anagram"
+    "leetcode/0242-valid-anagram",
+    "leetcode/0295-find-median-from-data-stream"
   ],
   "Knapsack Problem": [
     "leetcode/0322-coin-change"
@@ -127,7 +129,8 @@
     "leetcode/0451-sort-characters-by-frequency",
     "leetcode/1338-reduce-array-size-to-the-half",
     "leetcode/2208-minimum-operations-to-halve-array-sum",
-    "leetcode/1962-remove-stones-to-minimize-the-total"
+    "leetcode/1962-remove-stones-to-minimize-the-total",
+    "leetcode/0295-find-median-from-data-stream"
   ],
   "Bucket Sort": [
     "leetcode/0451-sort-characters-by-frequency"
@@ -182,5 +185,11 @@
   ],
   "Lowest Common Ancestor": [
     "leetcode/0236-lowest-common-ancestor-of-a-binary-tree"
+  ],
+  "Design": [
+    "leetcode/0295-find-median-from-data-stream"
+  ],
+  "Data Stream": [
+    "leetcode/0295-find-median-from-data-stream"
   ]
 }

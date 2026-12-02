@@ -32,6 +32,7 @@
     "leetcode/1008-construct-binary-search-tree-from-preorder-traversal",
     "leetcode/0543-diameter-of-binary-tree",
     "leetcode/0236-lowest-common-ancestor-of-a-binary-tree",
-    "leetcode/1962-remove-stones-to-minimize-the-total"
+    "leetcode/1962-remove-stones-to-minimize-the-total",
+    "leetcode/0295-find-median-from-data-stream"
   ]
 }

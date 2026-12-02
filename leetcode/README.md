@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-**33** problems solved — 9 Easy · 24 Medium · 0 Hard
+**34** problems solved — 9 Easy · 24 Medium · 1 Hard
 
 ## Contents
 
@@ -24,6 +24,7 @@
 | 0236 | [Lowest Common Ancestor of a Binary Tree](0236-lowest-common-ancestor-of-a-binary-tree/README.md) | Medium | Tree, Depth-First Search, Binary Tree, Binary Lifting, Lowest Common Ancestor |
 | 0238 | [Product of Array Except Self](0238-product-of-array-except-self/README.md) | Medium | Array, Prefix Sum |
 | 0242 | [Valid Anagram](0242-valid-anagram/README.md) | Easy | Hash Table, String, Sorting |
+| 0295 | [Find Median from Data Stream](0295-find-median-from-data-stream/README.md) | Hard | Two Pointers, Design, Sorting, Heap (Priority Queue), Data Stream |
 | 0300 | [Longest Increasing Subsequence](0300-longest-increasing-subsequence/README.md) | Medium | Array, Binary Search, Dynamic Programming, Longest Increasing Subsequence |
 | 0322 | [Coin Change](0322-coin-change/README.md) | Medium | Array, Dynamic Programming, Breadth-First Search, Knapsack Problem, Complete Knapsack |
 | 0451 | [Sort Characters By Frequency](0451-sort-characters-by-frequency/README.md) | Medium | Hash Table, String, Sorting, Heap (Priority Queue), Bucket Sort, Counting |
@@ -93,9 +94,11 @@
 | 2208 | [Minimum Operations to Halve Array Sum](2208-minimum-operations-to-halve-array-sum/README.md) | Array, Greedy, Heap (Priority Queue) |
 | 2279 | [Maximum Bags With Full Capacity of Rocks](2279-maximum-bags-with-full-capacity-of-rocks/README.md) | Array, Greedy, Sorting |
 
-### Hard (0)
+### Hard (1)
 
-_No problems solved yet._
+| # | Title | Topics |
+| --- | --- | --- |
+| 0295 | [Find Median from Data Stream](0295-find-median-from-data-stream/README.md) | Two Pointers, Design, Sorting, Heap (Priority Queue), Data Stream |
 
 ## By Topic
 
@@ -237,6 +240,15 @@ _No problems solved yet._
 </details>
 
 <details>
+<summary>Data Stream (1)</summary>
+
+| # | Title | Difficulty |
+| --- | --- | --- |
+| 0295 | [Find Median from Data Stream](0295-find-median-from-data-stream/README.md) | Hard |
+
+</details>
+
+<details>
 <summary>Depth-First Search (9)</summary>
 
 | # | Title | Difficulty |
@@ -250,6 +262,15 @@ _No problems solved yet._
 | 0841 | [Keys and Rooms](0841-keys-and-rooms/README.md) | Medium |
 | 1254 | [Number of Closed Islands](1254-number-of-closed-islands/README.md) | Medium |
 | 1971 | [Find if Path Exists in Graph](1971-find-if-path-exists-in-graph/README.md) | Easy |
+
+</details>
+
+<details>
+<summary>Design (1)</summary>
+
+| # | Title | Difficulty |
+| --- | --- | --- |
+| 0295 | [Find Median from Data Stream](0295-find-median-from-data-stream/README.md) | Hard |
 
 </details>
 
@@ -315,10 +336,11 @@ _No problems solved yet._
 </details>
 
 <details>
-<summary>Heap (Priority Queue) (4)</summary>
+<summary>Heap (Priority Queue) (5)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
+| 0295 | [Find Median from Data Stream](0295-find-median-from-data-stream/README.md) | Hard |
 | 0451 | [Sort Characters By Frequency](0451-sort-characters-by-frequency/README.md) | Medium |
 | 1338 | [Reduce Array Size to The Half](1338-reduce-array-size-to-the-half/README.md) | Medium |
 | 1962 | [Remove Stones to Minimize the Total](1962-remove-stones-to-minimize-the-total/README.md) | Medium |
@@ -395,11 +417,12 @@ _No problems solved yet._
 </details>
 
 <details>
-<summary>Sorting (8)</summary>
+<summary>Sorting (9)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
 | 0242 | [Valid Anagram](0242-valid-anagram/README.md) | Easy |
+| 0295 | [Find Median from Data Stream](0295-find-median-from-data-stream/README.md) | Hard |
 | 0451 | [Sort Characters By Frequency](0451-sort-characters-by-frequency/README.md) | Medium |
 | 0452 | [Minimum Number of Arrows to Burst Balloons](0452-minimum-number-of-arrows-to-burst-balloons/README.md) | Medium |
 | 0948 | [Bag of Tokens](0948-bag-of-tokens/README.md) | Medium |
@@ -448,10 +471,11 @@ _No problems solved yet._
 </details>
 
 <details>
-<summary>Two Pointers (3)</summary>
+<summary>Two Pointers (4)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
+| 0295 | [Find Median from Data Stream](0295-find-median-from-data-stream/README.md) | Hard |
 | 0653 | [Two Sum IV - Input is a BST](0653-two-sum-iv-input-is-a-bst/README.md) | Easy |
 | 0948 | [Bag of Tokens](0948-bag-of-tokens/README.md) | Medium |
 | 1877 | [Minimize Maximum Pair Sum in Array](1877-minimize-maximum-pair-sum-in-array/README.md) | Medium |
@@ -472,7 +496,7 @@ _No problems solved yet._
 ## By Language
 
 <details>
-<summary>python3 (33)</summary>
+<summary>python3 (34)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -486,6 +510,7 @@ _No problems solved yet._
 | 0236 | [Lowest Common Ancestor of a Binary Tree](0236-lowest-common-ancestor-of-a-binary-tree/README.md) | Medium |
 | 0238 | [Product of Array Except Self](0238-product-of-array-except-self/README.md) | Medium |
 | 0242 | [Valid Anagram](0242-valid-anagram/README.md) | Easy |
+| 0295 | [Find Median from Data Stream](0295-find-median-from-data-stream/README.md) | Hard |
 | 0300 | [Longest Increasing Subsequence](0300-longest-increasing-subsequence/README.md) | Medium |
 | 0322 | [Coin Change](0322-coin-change/README.md) | Medium |
 | 0451 | [Sort Characters By Frequency](0451-sort-characters-by-frequency/README.md) | Medium |
@@ -516,6 +541,7 @@ _No problems solved yet._
 
 | # | Title | Difficulty | Solved On |
 | --- | --- | --- | --- |
+| 0295 | [Find Median from Data Stream](0295-find-median-from-data-stream/README.md) | Hard | 2026-12-02 |
 | 1962 | [Remove Stones to Minimize the Total](1962-remove-stones-to-minimize-the-total/README.md) | Medium | 2026-12-02 |
 | 0236 | [Lowest Common Ancestor of a Binary Tree](0236-lowest-common-ancestor-of-a-binary-tree/README.md) | Medium | 2026-12-02 |
 | 0543 | [Diameter of Binary Tree](0543-diameter-of-binary-tree/README.md) | Easy | 2026-12-02 |
@@ -530,4 +556,3 @@ _No problems solved yet._
 | 0062 | [Unique Paths](0062-unique-paths/README.md) | Medium | 2026-11-02 |
 | 0709 | [To Lower Case](0709-to-lower-case/README.md) | Easy | 2026-11-01 |
 | 0746 | [Min Cost Climbing Stairs](0746-min-cost-climbing-stairs/README.md) | Easy | 2026-10-31 |
-| 0200 | [Number of Islands](0200-number-of-islands/README.md) | Medium | 2026-10-30 |

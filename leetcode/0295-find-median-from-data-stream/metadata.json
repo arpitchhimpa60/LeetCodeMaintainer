@@ -1,0 +1,24 @@
+{
+  "platform": "leetcode",
+  "problemId": "295",
+  "frontendId": "295",
+  "title": "Find Median from Data Stream",
+  "slug": "find-median-from-data-stream",
+  "difficulty": "Hard",
+  "topics": [
+    "Two Pointers",
+    "Design",
+    "Sorting",
+    "Heap (Priority Queue)",
+    "Data Stream"
+  ],
+  "companyTags": [],
+  "language": "python3",
+  "runtime": "8751 ms",
+  "memory": "42.9 MB",
+  "submissionId": "2207709362",
+  "acceptedAt": "2026-12-02T06:56:24.626Z",
+  "updatedAt": "2026-12-02T06:56:25.958Z",
+  "url": "https://leetcode.com/problems/find-median-from-data-stream/",
+  "version": 1
+}
