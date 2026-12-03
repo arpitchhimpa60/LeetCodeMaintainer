@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-**34** problems solved — 9 Easy · 24 Medium · 1 Hard
+**35** problems solved — 10 Easy · 24 Medium · 1 Hard
 
 ## Contents
 
@@ -27,6 +27,7 @@
 | 0295 | [Find Median from Data Stream](0295-find-median-from-data-stream/README.md) | Hard | Two Pointers, Design, Sorting, Heap (Priority Queue), Data Stream |
 | 0300 | [Longest Increasing Subsequence](0300-longest-increasing-subsequence/README.md) | Medium | Array, Binary Search, Dynamic Programming, Longest Increasing Subsequence |
 | 0322 | [Coin Change](0322-coin-change/README.md) | Medium | Array, Dynamic Programming, Breadth-First Search, Knapsack Problem, Complete Knapsack |
+| 0342 | [Power of Four](0342-power-of-four/README.md) | Easy | Math, Bit Manipulation, Recursion |
 | 0451 | [Sort Characters By Frequency](0451-sort-characters-by-frequency/README.md) | Medium | Hash Table, String, Sorting, Heap (Priority Queue), Bucket Sort, Counting |
 | 0452 | [Minimum Number of Arrows to Burst Balloons](0452-minimum-number-of-arrows-to-burst-balloons/README.md) | Medium | Array, Greedy, Sorting |
 | 0501 | [Find Mode in Binary Search Tree](0501-find-mode-in-binary-search-tree/README.md) | Easy | Tree, Depth-First Search, Binary Search Tree, Binary Tree |
@@ -51,11 +52,12 @@
 
 ## By Difficulty
 
-### Easy (9)
+### Easy (10)
 
 | # | Title | Topics |
 | --- | --- | --- |
 | 0242 | [Valid Anagram](0242-valid-anagram/README.md) | Hash Table, String, Sorting |
+| 0342 | [Power of Four](0342-power-of-four/README.md) | Math, Bit Manipulation, Recursion |
 | 0501 | [Find Mode in Binary Search Tree](0501-find-mode-in-binary-search-tree/README.md) | Tree, Depth-First Search, Binary Search Tree, Binary Tree |
 | 0543 | [Diameter of Binary Tree](0543-diameter-of-binary-tree/README.md) | Tree, Depth-First Search, Binary Tree, DP on Trees |
 | 0653 | [Two Sum IV - Input is a BST](0653-two-sum-iv-input-is-a-bst/README.md) | Hash Table, Two Pointers, Tree, Depth-First Search, Breadth-First Search, Binary Search Tree, Binary Tree |
@@ -172,6 +174,15 @@
 | 0543 | [Diameter of Binary Tree](0543-diameter-of-binary-tree/README.md) | Easy |
 | 0653 | [Two Sum IV - Input is a BST](0653-two-sum-iv-input-is-a-bst/README.md) | Easy |
 | 1008 | [Construct Binary Search Tree from Preorder Traversal](1008-construct-binary-search-tree-from-preorder-traversal/README.md) | Medium |
+
+</details>
+
+<details>
+<summary>Bit Manipulation (1)</summary>
+
+| # | Title | Difficulty |
+| --- | --- | --- |
+| 0342 | [Power of Four](0342-power-of-four/README.md) | Easy |
 
 </details>
 
@@ -376,11 +387,12 @@
 </details>
 
 <details>
-<summary>Math (1)</summary>
+<summary>Math (2)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
 | 0062 | [Unique Paths](0062-unique-paths/README.md) | Medium |
+| 0342 | [Power of Four](0342-power-of-four/README.md) | Easy |
 
 </details>
 
@@ -413,6 +425,15 @@
 | # | Title | Difficulty |
 | --- | --- | --- |
 | 0238 | [Product of Array Except Self](0238-product-of-array-except-self/README.md) | Medium |
+
+</details>
+
+<details>
+<summary>Recursion (1)</summary>
+
+| # | Title | Difficulty |
+| --- | --- | --- |
+| 0342 | [Power of Four](0342-power-of-four/README.md) | Easy |
 
 </details>
 
@@ -496,7 +517,7 @@
 ## By Language
 
 <details>
-<summary>python3 (34)</summary>
+<summary>python3 (35)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -513,6 +534,7 @@
 | 0295 | [Find Median from Data Stream](0295-find-median-from-data-stream/README.md) | Hard |
 | 0300 | [Longest Increasing Subsequence](0300-longest-increasing-subsequence/README.md) | Medium |
 | 0322 | [Coin Change](0322-coin-change/README.md) | Medium |
+| 0342 | [Power of Four](0342-power-of-four/README.md) | Easy |
 | 0451 | [Sort Characters By Frequency](0451-sort-characters-by-frequency/README.md) | Medium |
 | 0452 | [Minimum Number of Arrows to Burst Balloons](0452-minimum-number-of-arrows-to-burst-balloons/README.md) | Medium |
 | 0501 | [Find Mode in Binary Search Tree](0501-find-mode-in-binary-search-tree/README.md) | Easy |
@@ -541,6 +563,7 @@
 
 | # | Title | Difficulty | Solved On |
 | --- | --- | --- | --- |
+| 0342 | [Power of Four](0342-power-of-four/README.md) | Easy | 2026-12-03 |
 | 0295 | [Find Median from Data Stream](0295-find-median-from-data-stream/README.md) | Hard | 2026-12-02 |
 | 1962 | [Remove Stones to Minimize the Total](1962-remove-stones-to-minimize-the-total/README.md) | Medium | 2026-12-02 |
 | 0236 | [Lowest Common Ancestor of a Binary Tree](0236-lowest-common-ancestor-of-a-binary-tree/README.md) | Medium | 2026-12-02 |
@@ -555,4 +578,3 @@
 | 0063 | [Unique Paths II](0063-unique-paths-ii/README.md) | Medium | 2026-11-03 |
 | 0062 | [Unique Paths](0062-unique-paths/README.md) | Medium | 2026-11-02 |
 | 0709 | [To Lower Case](0709-to-lower-case/README.md) | Easy | 2026-11-01 |
-| 0746 | [Min Cost Climbing Stairs](0746-min-cost-climbing-stairs/README.md) | Easy | 2026-10-31 |

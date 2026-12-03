@@ -160,7 +160,8 @@
     "leetcode/0841-keys-and-rooms"
   ],
   "Math": [
-    "leetcode/0062-unique-paths"
+    "leetcode/0062-unique-paths",
+    "leetcode/0342-power-of-four"
   ],
   "Combinatorics": [
     "leetcode/0062-unique-paths"
@@ -191,5 +192,11 @@
   ],
   "Data Stream": [
     "leetcode/0295-find-median-from-data-stream"
+  ],
+  "Bit Manipulation": [
+    "leetcode/0342-power-of-four"
+  ],
+  "Recursion": [
+    "leetcode/0342-power-of-four"
   ]
 }

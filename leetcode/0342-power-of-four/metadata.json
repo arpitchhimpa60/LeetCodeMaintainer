@@ -1,0 +1,22 @@
+{
+  "platform": "leetcode",
+  "problemId": "342",
+  "frontendId": "342",
+  "title": "Power of Four",
+  "slug": "power-of-four",
+  "difficulty": "Easy",
+  "topics": [
+    "Math",
+    "Bit Manipulation",
+    "Recursion"
+  ],
+  "companyTags": [],
+  "language": "python3",
+  "runtime": "2 ms",
+  "memory": "19.1 MB",
+  "submissionId": "2208856503",
+  "acceptedAt": "2026-12-03T18:25:03.162Z",
+  "updatedAt": "2026-12-03T18:25:04.543Z",
+  "url": "https://leetcode.com/problems/power-of-four/",
+  "version": 1
+}

@@ -33,6 +33,7 @@
     "leetcode/0543-diameter-of-binary-tree",
     "leetcode/0236-lowest-common-ancestor-of-a-binary-tree",
     "leetcode/1962-remove-stones-to-minimize-the-total",
-    "leetcode/0295-find-median-from-data-stream"
+    "leetcode/0295-find-median-from-data-stream",
+    "leetcode/0342-power-of-four"
   ]
 }

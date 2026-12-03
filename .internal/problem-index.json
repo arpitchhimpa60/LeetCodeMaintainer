@@ -499,5 +499,19 @@
     ],
     "language": "python3",
     "acceptedAt": "2026-12-02T06:56:24.626Z"
+  },
+  {
+    "folderId": "leetcode/0342-power-of-four",
+    "frontendId": "342",
+    "title": "Power of Four",
+    "slug": "power-of-four",
+    "difficulty": "Easy",
+    "topics": [
+      "Math",
+      "Bit Manipulation",
+      "Recursion"
+    ],
+    "language": "python3",
+    "acceptedAt": "2026-12-03T18:25:03.162Z"
   }
 ]
