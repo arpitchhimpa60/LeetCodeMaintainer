@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-**35** problems solved — 10 Easy · 24 Medium · 1 Hard
+**36** problems solved — 11 Easy · 24 Medium · 1 Hard
 
 ## Contents
 
@@ -40,6 +40,7 @@
 | 0948 | [Bag of Tokens](0948-bag-of-tokens/README.md) | Medium | Array, Two Pointers, Greedy, Sorting |
 | 0994 | [Rotting Oranges](0994-rotting-oranges/README.md) | Medium | Array, Breadth-First Search, Matrix |
 | 1008 | [Construct Binary Search Tree from Preorder Traversal](1008-construct-binary-search-tree-from-preorder-traversal/README.md) | Medium | Array, Stack, Tree, Binary Search Tree, Monotonic Stack, Binary Tree |
+| 1137 | [N-th Tribonacci Number](1137-n-th-tribonacci-number/README.md) | Easy | Math, Dynamic Programming, Memoization |
 | 1254 | [Number of Closed Islands](1254-number-of-closed-islands/README.md) | Medium | Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix |
 | 1338 | [Reduce Array Size to The Half](1338-reduce-array-size-to-the-half/README.md) | Medium | Array, Hash Table, Greedy, Sorting, Heap (Priority Queue) |
 | 1351 | [Count Negative Numbers in a Sorted Matrix](1351-count-negative-numbers-in-a-sorted-matrix/README.md) | Easy | Array, Binary Search, Matrix |
@@ -52,7 +53,7 @@
 
 ## By Difficulty
 
-### Easy (10)
+### Easy (11)
 
 | # | Title | Topics |
 | --- | --- | --- |
@@ -64,6 +65,7 @@
 | 0709 | [To Lower Case](0709-to-lower-case/README.md) | String |
 | 0733 | [Flood Fill](0733-flood-fill/README.md) | Array, Depth-First Search, Breadth-First Search, Matrix |
 | 0746 | [Min Cost Climbing Stairs](0746-min-cost-climbing-stairs/README.md) | Array, Dynamic Programming |
+| 1137 | [N-th Tribonacci Number](1137-n-th-tribonacci-number/README.md) | Math, Dynamic Programming, Memoization |
 | 1351 | [Count Negative Numbers in a Sorted Matrix](1351-count-negative-numbers-in-a-sorted-matrix/README.md) | Array, Binary Search, Matrix |
 | 1971 | [Find if Path Exists in Graph](1971-find-if-path-exists-in-graph/README.md) | Depth-First Search, Breadth-First Search, Union-Find, Graph Theory |
 
@@ -295,7 +297,7 @@
 </details>
 
 <details>
-<summary>Dynamic Programming (6)</summary>
+<summary>Dynamic Programming (7)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -305,6 +307,7 @@
 | 0300 | [Longest Increasing Subsequence](0300-longest-increasing-subsequence/README.md) | Medium |
 | 0322 | [Coin Change](0322-coin-change/README.md) | Medium |
 | 0746 | [Min Cost Climbing Stairs](0746-min-cost-climbing-stairs/README.md) | Easy |
+| 1137 | [N-th Tribonacci Number](1137-n-th-tribonacci-number/README.md) | Easy |
 
 </details>
 
@@ -387,12 +390,13 @@
 </details>
 
 <details>
-<summary>Math (2)</summary>
+<summary>Math (3)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
 | 0062 | [Unique Paths](0062-unique-paths/README.md) | Medium |
 | 0342 | [Power of Four](0342-power-of-four/README.md) | Easy |
+| 1137 | [N-th Tribonacci Number](1137-n-th-tribonacci-number/README.md) | Easy |
 
 </details>
 
@@ -407,6 +411,15 @@
 | 0994 | [Rotting Oranges](0994-rotting-oranges/README.md) | Medium |
 | 1254 | [Number of Closed Islands](1254-number-of-closed-islands/README.md) | Medium |
 | 1351 | [Count Negative Numbers in a Sorted Matrix](1351-count-negative-numbers-in-a-sorted-matrix/README.md) | Easy |
+
+</details>
+
+<details>
+<summary>Memoization (1)</summary>
+
+| # | Title | Difficulty |
+| --- | --- | --- |
+| 1137 | [N-th Tribonacci Number](1137-n-th-tribonacci-number/README.md) | Easy |
 
 </details>
 
@@ -517,7 +530,7 @@
 ## By Language
 
 <details>
-<summary>python3 (35)</summary>
+<summary>python3 (36)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -547,6 +560,7 @@
 | 0948 | [Bag of Tokens](0948-bag-of-tokens/README.md) | Medium |
 | 0994 | [Rotting Oranges](0994-rotting-oranges/README.md) | Medium |
 | 1008 | [Construct Binary Search Tree from Preorder Traversal](1008-construct-binary-search-tree-from-preorder-traversal/README.md) | Medium |
+| 1137 | [N-th Tribonacci Number](1137-n-th-tribonacci-number/README.md) | Easy |
 | 1254 | [Number of Closed Islands](1254-number-of-closed-islands/README.md) | Medium |
 | 1338 | [Reduce Array Size to The Half](1338-reduce-array-size-to-the-half/README.md) | Medium |
 | 1351 | [Count Negative Numbers in a Sorted Matrix](1351-count-negative-numbers-in-a-sorted-matrix/README.md) | Easy |
@@ -563,6 +577,7 @@
 
 | # | Title | Difficulty | Solved On |
 | --- | --- | --- | --- |
+| 1137 | [N-th Tribonacci Number](1137-n-th-tribonacci-number/README.md) | Easy | 2026-12-04 |
 | 0342 | [Power of Four](0342-power-of-four/README.md) | Easy | 2026-12-03 |
 | 0295 | [Find Median from Data Stream](0295-find-median-from-data-stream/README.md) | Hard | 2026-12-02 |
 | 1962 | [Remove Stones to Minimize the Total](1962-remove-stones-to-minimize-the-total/README.md) | Medium | 2026-12-02 |
@@ -577,4 +592,3 @@
 | 0242 | [Valid Anagram](0242-valid-anagram/README.md) | Easy | 2026-11-04 |
 | 0063 | [Unique Paths II](0063-unique-paths-ii/README.md) | Medium | 2026-11-03 |
 | 0062 | [Unique Paths](0062-unique-paths/README.md) | Medium | 2026-11-02 |
-| 0709 | [To Lower Case](0709-to-lower-case/README.md) | Easy | 2026-11-01 |

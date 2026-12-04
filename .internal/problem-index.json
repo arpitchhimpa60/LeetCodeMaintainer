@@ -513,5 +513,19 @@
     ],
     "language": "python3",
     "acceptedAt": "2026-12-03T18:25:03.162Z"
+  },
+  {
+    "folderId": "leetcode/1137-n-th-tribonacci-number",
+    "frontendId": "1137",
+    "title": "N-th Tribonacci Number",
+    "slug": "n-th-tribonacci-number",
+    "difficulty": "Easy",
+    "topics": [
+      "Math",
+      "Dynamic Programming",
+      "Memoization"
+    ],
+    "language": "python3",
+    "acceptedAt": "2026-12-04T17:00:32.798Z"
   }
 ]
