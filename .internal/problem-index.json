@@ -527,5 +527,18 @@
     ],
     "language": "python3",
     "acceptedAt": "2026-12-04T17:00:32.798Z"
+  },
+  {
+    "folderId": "leetcode/0213-house-robber-ii",
+    "frontendId": "213",
+    "title": "House Robber II",
+    "slug": "house-robber-ii",
+    "difficulty": "Medium",
+    "topics": [
+      "Array",
+      "Dynamic Programming"
+    ],
+    "language": "python3",
+    "acceptedAt": "2026-12-06T13:46:39.709Z"
   }
 ]
