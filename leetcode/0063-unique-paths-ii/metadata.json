@@ -13,10 +13,10 @@
   "companyTags": [],
   "language": "python3",
   "runtime": "0 ms",
-  "memory": "19.5 MB",
-  "submissionId": "2188455209",
-  "acceptedAt": "2026-11-03T09:14:43.511Z",
-  "updatedAt": "2026-11-03T09:14:44.475Z",
+  "memory": "19.3 MB",
+  "submissionId": "2211466095",
+  "acceptedAt": "2026-12-07T11:45:00.567Z",
+  "updatedAt": "2026-12-07T11:45:01.741Z",
   "url": "https://leetcode.com/problems/unique-paths-ii/",
-  "version": 1
+  "version": 2
 }

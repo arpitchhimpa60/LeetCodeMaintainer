@@ -616,6 +616,7 @@
 
 | # | Title | Difficulty | Solved On |
 | --- | --- | --- | --- |
+| 0063 | [Unique Paths II](0063-unique-paths-ii/README.md) | Medium | 2026-12-07 |
 | 0120 | [Triangle](0120-triangle/README.md) | Medium | 2026-12-07 |
 | 0064 | [Minimum Path Sum](0064-minimum-path-sum/README.md) | Medium | 2026-12-07 |
 | 0056 | [Merge Intervals](0056-merge-intervals/README.md) | Medium | 2026-12-07 |
@@ -630,4 +631,3 @@
 | 0543 | [Diameter of Binary Tree](0543-diameter-of-binary-tree/README.md) | Easy | 2026-12-02 |
 | 1008 | [Construct Binary Search Tree from Preorder Traversal](1008-construct-binary-search-tree-from-preorder-traversal/README.md) | Medium | 2026-12-01 |
 | 0653 | [Two Sum IV - Input is a BST](0653-two-sum-iv-input-is-a-bst/README.md) | Easy | 2026-12-01 |
-| 0994 | [Rotting Oranges](0994-rotting-oranges/README.md) | Medium | 2026-11-24 |
