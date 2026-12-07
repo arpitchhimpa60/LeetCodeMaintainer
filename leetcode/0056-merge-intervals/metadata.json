@@ -1,0 +1,22 @@
+{
+  "platform": "leetcode",
+  "problemId": "56",
+  "frontendId": "56",
+  "title": "Merge Intervals",
+  "slug": "merge-intervals",
+  "difficulty": "Medium",
+  "topics": [
+    "Array",
+    "Sorting",
+    "Quicksort"
+  ],
+  "companyTags": [],
+  "language": "python3",
+  "runtime": "9 ms",
+  "memory": "23.2 MB",
+  "submissionId": "2211345332",
+  "acceptedAt": "2026-12-07T08:44:37.478Z",
+  "updatedAt": "2026-12-07T08:44:38.429Z",
+  "url": "https://leetcode.com/problems/merge-intervals/",
+  "version": 1
+}

@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-**39** problems solved — 11 Easy · 27 Medium · 1 Hard
+**40** problems solved — 11 Easy · 28 Medium · 1 Hard
 
 ## Contents
 
@@ -14,6 +14,7 @@
 
 | # | Title | Difficulty | Topics |
 | --- | --- | --- | --- |
+| 0056 | [Merge Intervals](0056-merge-intervals/README.md) | Medium | Array, Sorting, Quicksort |
 | 0057 | [Insert Interval](0057-insert-interval/README.md) | Medium | Array |
 | 0062 | [Unique Paths](0062-unique-paths/README.md) | Medium | Math, Dynamic Programming, Combinatorics |
 | 0063 | [Unique Paths II](0063-unique-paths-ii/README.md) | Medium | Array, Dynamic Programming, Matrix |
@@ -72,10 +73,11 @@
 | 1351 | [Count Negative Numbers in a Sorted Matrix](1351-count-negative-numbers-in-a-sorted-matrix/README.md) | Array, Binary Search, Matrix |
 | 1971 | [Find if Path Exists in Graph](1971-find-if-path-exists-in-graph/README.md) | Depth-First Search, Breadth-First Search, Union-Find, Graph Theory |
 
-### Medium (27)
+### Medium (28)
 
 | # | Title | Topics |
 | --- | --- | --- |
+| 0056 | [Merge Intervals](0056-merge-intervals/README.md) | Array, Sorting, Quicksort |
 | 0057 | [Insert Interval](0057-insert-interval/README.md) | Array |
 | 0062 | [Unique Paths](0062-unique-paths/README.md) | Math, Dynamic Programming, Combinatorics |
 | 0063 | [Unique Paths II](0063-unique-paths-ii/README.md) | Array, Dynamic Programming, Matrix |
@@ -113,10 +115,11 @@
 ## By Topic
 
 <details>
-<summary>Array (22)</summary>
+<summary>Array (23)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
+| 0056 | [Merge Intervals](0056-merge-intervals/README.md) | Medium |
 | 0057 | [Insert Interval](0057-insert-interval/README.md) | Medium |
 | 0063 | [Unique Paths II](0063-unique-paths-ii/README.md) | Medium |
 | 0134 | [Gas Station](0134-gas-station/README.md) | Medium |
@@ -453,6 +456,15 @@
 </details>
 
 <details>
+<summary>Quicksort (1)</summary>
+
+| # | Title | Difficulty |
+| --- | --- | --- |
+| 0056 | [Merge Intervals](0056-merge-intervals/README.md) | Medium |
+
+</details>
+
+<details>
 <summary>Recursion (1)</summary>
 
 | # | Title | Difficulty |
@@ -462,10 +474,11 @@
 </details>
 
 <details>
-<summary>Sorting (9)</summary>
+<summary>Sorting (10)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
+| 0056 | [Merge Intervals](0056-merge-intervals/README.md) | Medium |
 | 0242 | [Valid Anagram](0242-valid-anagram/README.md) | Easy |
 | 0295 | [Find Median from Data Stream](0295-find-median-from-data-stream/README.md) | Hard |
 | 0451 | [Sort Characters By Frequency](0451-sort-characters-by-frequency/README.md) | Medium |
@@ -541,10 +554,11 @@
 ## By Language
 
 <details>
-<summary>python3 (39)</summary>
+<summary>python3 (40)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
+| 0056 | [Merge Intervals](0056-merge-intervals/README.md) | Medium |
 | 0057 | [Insert Interval](0057-insert-interval/README.md) | Medium |
 | 0062 | [Unique Paths](0062-unique-paths/README.md) | Medium |
 | 0063 | [Unique Paths II](0063-unique-paths-ii/README.md) | Medium |
@@ -591,6 +605,7 @@
 
 | # | Title | Difficulty | Solved On |
 | --- | --- | --- | --- |
+| 0056 | [Merge Intervals](0056-merge-intervals/README.md) | Medium | 2026-12-07 |
 | 0057 | [Insert Interval](0057-insert-interval/README.md) | Medium | 2026-12-07 |
 | 0134 | [Gas Station](0134-gas-station/README.md) | Medium | 2026-12-07 |
 | 0213 | [House Robber II](0213-house-robber-ii/README.md) | Medium | 2026-12-06 |
@@ -605,4 +620,3 @@
 | 0994 | [Rotting Oranges](0994-rotting-oranges/README.md) | Medium | 2026-11-24 |
 | 1254 | [Number of Closed Islands](1254-number-of-closed-islands/README.md) | Medium | 2026-11-23 |
 | 0300 | [Longest Increasing Subsequence](0300-longest-increasing-subsequence/README.md) | Medium | 2026-11-16 |
-| 0238 | [Product of Array Except Self](0238-product-of-array-except-self/README.md) | Medium | 2026-11-07 |

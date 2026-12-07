@@ -565,5 +565,19 @@
     ],
     "language": "python3",
     "acceptedAt": "2026-12-07T08:26:26.365Z"
+  },
+  {
+    "folderId": "leetcode/0056-merge-intervals",
+    "frontendId": "56",
+    "title": "Merge Intervals",
+    "slug": "merge-intervals",
+    "difficulty": "Medium",
+    "topics": [
+      "Array",
+      "Sorting",
+      "Quicksort"
+    ],
+    "language": "python3",
+    "acceptedAt": "2026-12-07T08:44:37.478Z"
   }
 ]

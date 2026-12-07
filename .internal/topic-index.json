@@ -70,7 +70,8 @@
     "leetcode/1962-remove-stones-to-minimize-the-total",
     "leetcode/0213-house-robber-ii",
     "leetcode/0134-gas-station",
-    "leetcode/0057-insert-interval"
+    "leetcode/0057-insert-interval",
+    "leetcode/0056-merge-intervals"
   ],
   "Two Pointers": [
     "leetcode/0948-bag-of-tokens",
@@ -98,7 +99,8 @@
     "leetcode/1338-reduce-array-size-to-the-half",
     "leetcode/2279-maximum-bags-with-full-capacity-of-rocks",
     "leetcode/0242-valid-anagram",
-    "leetcode/0295-find-median-from-data-stream"
+    "leetcode/0295-find-median-from-data-stream",
+    "leetcode/0056-merge-intervals"
   ],
   "Knapsack Problem": [
     "leetcode/0322-coin-change"
@@ -208,5 +210,8 @@
   ],
   "Memoization": [
     "leetcode/1137-n-th-tribonacci-number"
+  ],
+  "Quicksort": [
+    "leetcode/0056-merge-intervals"
   ]
 }
