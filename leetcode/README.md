@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-**37** problems solved — 11 Easy · 25 Medium · 1 Hard
+**38** problems solved — 11 Easy · 26 Medium · 1 Hard
 
 ## Contents
 
@@ -20,6 +20,7 @@
 | 0102 | [Binary Tree Level Order Traversal](0102-binary-tree-level-order-traversal/README.md) | Medium | Tree, Breadth-First Search, Binary Tree |
 | 0103 | [Binary Tree Zigzag Level Order Traversal](0103-binary-tree-zigzag-level-order-traversal/README.md) | Medium | Tree, Breadth-First Search, Binary Tree |
 | 0107 | [Binary Tree Level Order Traversal II](0107-binary-tree-level-order-traversal-ii/README.md) | Medium | Tree, Breadth-First Search, Binary Tree |
+| 0134 | [Gas Station](0134-gas-station/README.md) | Medium | Array, Greedy |
 | 0200 | [Number of Islands](0200-number-of-islands/README.md) | Medium | Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix |
 | 0213 | [House Robber II](0213-house-robber-ii/README.md) | Medium | Array, Dynamic Programming |
 | 0236 | [Lowest Common Ancestor of a Binary Tree](0236-lowest-common-ancestor-of-a-binary-tree/README.md) | Medium | Tree, Depth-First Search, Binary Tree, Binary Lifting, Lowest Common Ancestor |
@@ -70,7 +71,7 @@
 | 1351 | [Count Negative Numbers in a Sorted Matrix](1351-count-negative-numbers-in-a-sorted-matrix/README.md) | Array, Binary Search, Matrix |
 | 1971 | [Find if Path Exists in Graph](1971-find-if-path-exists-in-graph/README.md) | Depth-First Search, Breadth-First Search, Union-Find, Graph Theory |
 
-### Medium (25)
+### Medium (26)
 
 | # | Title | Topics |
 | --- | --- | --- |
@@ -80,6 +81,7 @@
 | 0102 | [Binary Tree Level Order Traversal](0102-binary-tree-level-order-traversal/README.md) | Tree, Breadth-First Search, Binary Tree |
 | 0103 | [Binary Tree Zigzag Level Order Traversal](0103-binary-tree-zigzag-level-order-traversal/README.md) | Tree, Breadth-First Search, Binary Tree |
 | 0107 | [Binary Tree Level Order Traversal II](0107-binary-tree-level-order-traversal-ii/README.md) | Tree, Breadth-First Search, Binary Tree |
+| 0134 | [Gas Station](0134-gas-station/README.md) | Array, Greedy |
 | 0200 | [Number of Islands](0200-number-of-islands/README.md) | Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix |
 | 0213 | [House Robber II](0213-house-robber-ii/README.md) | Array, Dynamic Programming |
 | 0236 | [Lowest Common Ancestor of a Binary Tree](0236-lowest-common-ancestor-of-a-binary-tree/README.md) | Tree, Depth-First Search, Binary Tree, Binary Lifting, Lowest Common Ancestor |
@@ -109,11 +111,12 @@
 ## By Topic
 
 <details>
-<summary>Array (20)</summary>
+<summary>Array (21)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
 | 0063 | [Unique Paths II](0063-unique-paths-ii/README.md) | Medium |
+| 0134 | [Gas Station](0134-gas-station/README.md) | Medium |
 | 0200 | [Number of Islands](0200-number-of-islands/README.md) | Medium |
 | 0213 | [House Robber II](0213-house-robber-ii/README.md) | Medium |
 | 0238 | [Product of Array Except Self](0238-product-of-array-except-self/README.md) | Medium |
@@ -326,10 +329,11 @@
 </details>
 
 <details>
-<summary>Greedy (8)</summary>
+<summary>Greedy (9)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
+| 0134 | [Gas Station](0134-gas-station/README.md) | Medium |
 | 0452 | [Minimum Number of Arrows to Burst Balloons](0452-minimum-number-of-arrows-to-burst-balloons/README.md) | Medium |
 | 0948 | [Bag of Tokens](0948-bag-of-tokens/README.md) | Medium |
 | 1338 | [Reduce Array Size to The Half](1338-reduce-array-size-to-the-half/README.md) | Medium |
@@ -534,7 +538,7 @@
 ## By Language
 
 <details>
-<summary>python3 (37)</summary>
+<summary>python3 (38)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -544,6 +548,7 @@
 | 0102 | [Binary Tree Level Order Traversal](0102-binary-tree-level-order-traversal/README.md) | Medium |
 | 0103 | [Binary Tree Zigzag Level Order Traversal](0103-binary-tree-zigzag-level-order-traversal/README.md) | Medium |
 | 0107 | [Binary Tree Level Order Traversal II](0107-binary-tree-level-order-traversal-ii/README.md) | Medium |
+| 0134 | [Gas Station](0134-gas-station/README.md) | Medium |
 | 0200 | [Number of Islands](0200-number-of-islands/README.md) | Medium |
 | 0213 | [House Robber II](0213-house-robber-ii/README.md) | Medium |
 | 0236 | [Lowest Common Ancestor of a Binary Tree](0236-lowest-common-ancestor-of-a-binary-tree/README.md) | Medium |
@@ -582,6 +587,7 @@
 
 | # | Title | Difficulty | Solved On |
 | --- | --- | --- | --- |
+| 0134 | [Gas Station](0134-gas-station/README.md) | Medium | 2026-12-07 |
 | 0213 | [House Robber II](0213-house-robber-ii/README.md) | Medium | 2026-12-06 |
 | 1137 | [N-th Tribonacci Number](1137-n-th-tribonacci-number/README.md) | Easy | 2026-12-04 |
 | 0342 | [Power of Four](0342-power-of-four/README.md) | Easy | 2026-12-03 |
@@ -596,4 +602,3 @@
 | 0300 | [Longest Increasing Subsequence](0300-longest-increasing-subsequence/README.md) | Medium | 2026-11-16 |
 | 0238 | [Product of Array Except Self](0238-product-of-array-except-self/README.md) | Medium | 2026-11-07 |
 | 0242 | [Valid Anagram](0242-valid-anagram/README.md) | Easy | 2026-11-04 |
-| 0063 | [Unique Paths II](0063-unique-paths-ii/README.md) | Medium | 2026-11-03 |

@@ -36,6 +36,7 @@
     "leetcode/0295-find-median-from-data-stream",
     "leetcode/0342-power-of-four",
     "leetcode/1137-n-th-tribonacci-number",
-    "leetcode/0213-house-robber-ii"
+    "leetcode/0213-house-robber-ii",
+    "leetcode/0134-gas-station"
   ]
 }

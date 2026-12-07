@@ -540,5 +540,18 @@
     ],
     "language": "python3",
     "acceptedAt": "2026-12-06T13:46:39.709Z"
+  },
+  {
+    "folderId": "leetcode/0134-gas-station",
+    "frontendId": "134",
+    "title": "Gas Station",
+    "slug": "gas-station",
+    "difficulty": "Medium",
+    "topics": [
+      "Array",
+      "Greedy"
+    ],
+    "language": "python3",
+    "acceptedAt": "2026-12-07T07:25:13.897Z"
   }
 ]
