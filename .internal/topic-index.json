@@ -5,7 +5,8 @@
     "leetcode/0709-to-lower-case",
     "leetcode/0242-valid-anagram",
     "leetcode/1143-longest-common-subsequence",
-    "leetcode/0516-longest-palindromic-subsequence"
+    "leetcode/0516-longest-palindromic-subsequence",
+    "leetcode/0583-delete-operation-for-two-strings"
   ],
   "Dynamic Programming": [
     "leetcode/0091-decode-ways",
@@ -19,7 +20,8 @@
     "leetcode/0064-minimum-path-sum",
     "leetcode/0120-triangle",
     "leetcode/1143-longest-common-subsequence",
-    "leetcode/0516-longest-palindromic-subsequence"
+    "leetcode/0516-longest-palindromic-subsequence",
+    "leetcode/0583-delete-operation-for-two-strings"
   ],
   "Tree": [
     "leetcode/0102-binary-tree-level-order-traversal",
@@ -224,6 +226,7 @@
     "leetcode/0056-merge-intervals"
   ],
   "Longest Common Subsequence": [
-    "leetcode/1143-longest-common-subsequence"
+    "leetcode/1143-longest-common-subsequence",
+    "leetcode/0583-delete-operation-for-two-strings"
   ]
 }

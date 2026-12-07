@@ -43,6 +43,7 @@
     "leetcode/0064-minimum-path-sum",
     "leetcode/0120-triangle",
     "leetcode/1143-longest-common-subsequence",
-    "leetcode/0516-longest-palindromic-subsequence"
+    "leetcode/0516-longest-palindromic-subsequence",
+    "leetcode/0583-delete-operation-for-two-strings"
   ]
 }
