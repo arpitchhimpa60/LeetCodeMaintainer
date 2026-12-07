@@ -11,11 +11,11 @@
   ],
   "companyTags": [],
   "language": "python3",
-  "runtime": "1384 ms",
-  "memory": "44.3 MB",
-  "submissionId": "2211568527",
-  "acceptedAt": "2026-12-07T14:22:49.327Z",
-  "updatedAt": "2026-12-07T14:22:50.605Z",
+  "runtime": "1202 ms",
+  "memory": "44.4 MB",
+  "submissionId": "2211569292",
+  "acceptedAt": "2026-12-07T14:23:53.495Z",
+  "updatedAt": "2026-12-07T14:23:54.080Z",
   "url": "https://leetcode.com/problems/longest-palindromic-subsequence/",
-  "version": 1
+  "version": 2
 }
