@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-**40** problems solved — 11 Easy · 28 Medium · 1 Hard
+**41** problems solved — 11 Easy · 29 Medium · 1 Hard
 
 ## Contents
 
@@ -18,6 +18,7 @@
 | 0057 | [Insert Interval](0057-insert-interval/README.md) | Medium | Array |
 | 0062 | [Unique Paths](0062-unique-paths/README.md) | Medium | Math, Dynamic Programming, Combinatorics |
 | 0063 | [Unique Paths II](0063-unique-paths-ii/README.md) | Medium | Array, Dynamic Programming, Matrix |
+| 0064 | [Minimum Path Sum](0064-minimum-path-sum/README.md) | Medium | Array, Dynamic Programming, Matrix |
 | 0091 | [Decode Ways](0091-decode-ways/README.md) | Medium | String, Dynamic Programming |
 | 0102 | [Binary Tree Level Order Traversal](0102-binary-tree-level-order-traversal/README.md) | Medium | Tree, Breadth-First Search, Binary Tree |
 | 0103 | [Binary Tree Zigzag Level Order Traversal](0103-binary-tree-zigzag-level-order-traversal/README.md) | Medium | Tree, Breadth-First Search, Binary Tree |
@@ -73,7 +74,7 @@
 | 1351 | [Count Negative Numbers in a Sorted Matrix](1351-count-negative-numbers-in-a-sorted-matrix/README.md) | Array, Binary Search, Matrix |
 | 1971 | [Find if Path Exists in Graph](1971-find-if-path-exists-in-graph/README.md) | Depth-First Search, Breadth-First Search, Union-Find, Graph Theory |
 
-### Medium (28)
+### Medium (29)
 
 | # | Title | Topics |
 | --- | --- | --- |
@@ -81,6 +82,7 @@
 | 0057 | [Insert Interval](0057-insert-interval/README.md) | Array |
 | 0062 | [Unique Paths](0062-unique-paths/README.md) | Math, Dynamic Programming, Combinatorics |
 | 0063 | [Unique Paths II](0063-unique-paths-ii/README.md) | Array, Dynamic Programming, Matrix |
+| 0064 | [Minimum Path Sum](0064-minimum-path-sum/README.md) | Array, Dynamic Programming, Matrix |
 | 0091 | [Decode Ways](0091-decode-ways/README.md) | String, Dynamic Programming |
 | 0102 | [Binary Tree Level Order Traversal](0102-binary-tree-level-order-traversal/README.md) | Tree, Breadth-First Search, Binary Tree |
 | 0103 | [Binary Tree Zigzag Level Order Traversal](0103-binary-tree-zigzag-level-order-traversal/README.md) | Tree, Breadth-First Search, Binary Tree |
@@ -115,13 +117,14 @@
 ## By Topic
 
 <details>
-<summary>Array (23)</summary>
+<summary>Array (24)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
 | 0056 | [Merge Intervals](0056-merge-intervals/README.md) | Medium |
 | 0057 | [Insert Interval](0057-insert-interval/README.md) | Medium |
 | 0063 | [Unique Paths II](0063-unique-paths-ii/README.md) | Medium |
+| 0064 | [Minimum Path Sum](0064-minimum-path-sum/README.md) | Medium |
 | 0134 | [Gas Station](0134-gas-station/README.md) | Medium |
 | 0200 | [Number of Islands](0200-number-of-islands/README.md) | Medium |
 | 0213 | [House Robber II](0213-house-robber-ii/README.md) | Medium |
@@ -309,12 +312,13 @@
 </details>
 
 <details>
-<summary>Dynamic Programming (8)</summary>
+<summary>Dynamic Programming (9)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
 | 0062 | [Unique Paths](0062-unique-paths/README.md) | Medium |
 | 0063 | [Unique Paths II](0063-unique-paths-ii/README.md) | Medium |
+| 0064 | [Minimum Path Sum](0064-minimum-path-sum/README.md) | Medium |
 | 0091 | [Decode Ways](0091-decode-ways/README.md) | Medium |
 | 0213 | [House Robber II](0213-house-robber-ii/README.md) | Medium |
 | 0300 | [Longest Increasing Subsequence](0300-longest-increasing-subsequence/README.md) | Medium |
@@ -415,11 +419,12 @@
 </details>
 
 <details>
-<summary>Matrix (6)</summary>
+<summary>Matrix (7)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
 | 0063 | [Unique Paths II](0063-unique-paths-ii/README.md) | Medium |
+| 0064 | [Minimum Path Sum](0064-minimum-path-sum/README.md) | Medium |
 | 0200 | [Number of Islands](0200-number-of-islands/README.md) | Medium |
 | 0733 | [Flood Fill](0733-flood-fill/README.md) | Easy |
 | 0994 | [Rotting Oranges](0994-rotting-oranges/README.md) | Medium |
@@ -554,7 +559,7 @@
 ## By Language
 
 <details>
-<summary>python3 (40)</summary>
+<summary>python3 (41)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -562,6 +567,7 @@
 | 0057 | [Insert Interval](0057-insert-interval/README.md) | Medium |
 | 0062 | [Unique Paths](0062-unique-paths/README.md) | Medium |
 | 0063 | [Unique Paths II](0063-unique-paths-ii/README.md) | Medium |
+| 0064 | [Minimum Path Sum](0064-minimum-path-sum/README.md) | Medium |
 | 0091 | [Decode Ways](0091-decode-ways/README.md) | Medium |
 | 0102 | [Binary Tree Level Order Traversal](0102-binary-tree-level-order-traversal/README.md) | Medium |
 | 0103 | [Binary Tree Zigzag Level Order Traversal](0103-binary-tree-zigzag-level-order-traversal/README.md) | Medium |
@@ -605,6 +611,7 @@
 
 | # | Title | Difficulty | Solved On |
 | --- | --- | --- | --- |
+| 0064 | [Minimum Path Sum](0064-minimum-path-sum/README.md) | Medium | 2026-12-07 |
 | 0056 | [Merge Intervals](0056-merge-intervals/README.md) | Medium | 2026-12-07 |
 | 0057 | [Insert Interval](0057-insert-interval/README.md) | Medium | 2026-12-07 |
 | 0134 | [Gas Station](0134-gas-station/README.md) | Medium | 2026-12-07 |
@@ -619,4 +626,3 @@
 | 0653 | [Two Sum IV - Input is a BST](0653-two-sum-iv-input-is-a-bst/README.md) | Easy | 2026-12-01 |
 | 0994 | [Rotting Oranges](0994-rotting-oranges/README.md) | Medium | 2026-11-24 |
 | 1254 | [Number of Closed Islands](1254-number-of-closed-islands/README.md) | Medium | 2026-11-23 |
-| 0300 | [Longest Increasing Subsequence](0300-longest-increasing-subsequence/README.md) | Medium | 2026-11-16 |

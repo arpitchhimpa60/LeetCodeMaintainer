@@ -39,6 +39,7 @@
     "leetcode/0213-house-robber-ii",
     "leetcode/0134-gas-station",
     "leetcode/0057-insert-interval",
-    "leetcode/0056-merge-intervals"
+    "leetcode/0056-merge-intervals",
+    "leetcode/0064-minimum-path-sum"
   ]
 }

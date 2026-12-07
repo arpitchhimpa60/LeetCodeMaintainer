@@ -1,0 +1,22 @@
+{
+  "platform": "leetcode",
+  "problemId": "64",
+  "frontendId": "64",
+  "title": "Minimum Path Sum",
+  "slug": "minimum-path-sum",
+  "difficulty": "Medium",
+  "topics": [
+    "Array",
+    "Dynamic Programming",
+    "Matrix"
+  ],
+  "companyTags": [],
+  "language": "python3",
+  "runtime": "11 ms",
+  "memory": "22.1 MB",
+  "submissionId": "2211435786",
+  "acceptedAt": "2026-12-07T10:52:27.114Z",
+  "updatedAt": "2026-12-07T10:52:28.610Z",
+  "url": "https://leetcode.com/problems/minimum-path-sum/",
+  "version": 1
+}
