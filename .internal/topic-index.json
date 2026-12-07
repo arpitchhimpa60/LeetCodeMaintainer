@@ -3,7 +3,8 @@
     "leetcode/0091-decode-ways",
     "leetcode/0451-sort-characters-by-frequency",
     "leetcode/0709-to-lower-case",
-    "leetcode/0242-valid-anagram"
+    "leetcode/0242-valid-anagram",
+    "leetcode/1143-longest-common-subsequence"
   ],
   "Dynamic Programming": [
     "leetcode/0091-decode-ways",
@@ -15,7 +16,8 @@
     "leetcode/1137-n-th-tribonacci-number",
     "leetcode/0213-house-robber-ii",
     "leetcode/0064-minimum-path-sum",
-    "leetcode/0120-triangle"
+    "leetcode/0120-triangle",
+    "leetcode/1143-longest-common-subsequence"
   ],
   "Tree": [
     "leetcode/0102-binary-tree-level-order-traversal",
@@ -218,5 +220,8 @@
   ],
   "Quicksort": [
     "leetcode/0056-merge-intervals"
+  ],
+  "Longest Common Subsequence": [
+    "leetcode/1143-longest-common-subsequence"
   ]
 }
