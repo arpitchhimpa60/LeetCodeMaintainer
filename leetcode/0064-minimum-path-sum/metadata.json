@@ -12,11 +12,11 @@
   ],
   "companyTags": [],
   "language": "python3",
-  "runtime": "11 ms",
-  "memory": "22.1 MB",
-  "submissionId": "2211435786",
-  "acceptedAt": "2026-12-07T10:52:27.114Z",
-  "updatedAt": "2026-12-07T10:52:28.610Z",
+  "runtime": "10 ms",
+  "memory": "21.5 MB",
+  "submissionId": "2211435858",
+  "acceptedAt": "2026-12-07T10:52:34.984Z",
+  "updatedAt": "2026-12-07T11:53:06.305Z",
   "url": "https://leetcode.com/problems/minimum-path-sum/",
-  "version": 1
+  "version": 2
 }
