@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-**43** problems solved — 11 Easy · 31 Medium · 1 Hard
+**44** problems solved — 11 Easy · 32 Medium · 1 Hard
 
 ## Contents
 
@@ -37,6 +37,7 @@
 | 0451 | [Sort Characters By Frequency](0451-sort-characters-by-frequency/README.md) | Medium | Hash Table, String, Sorting, Heap (Priority Queue), Bucket Sort, Counting |
 | 0452 | [Minimum Number of Arrows to Burst Balloons](0452-minimum-number-of-arrows-to-burst-balloons/README.md) | Medium | Array, Greedy, Sorting |
 | 0501 | [Find Mode in Binary Search Tree](0501-find-mode-in-binary-search-tree/README.md) | Easy | Tree, Depth-First Search, Binary Search Tree, Binary Tree |
+| 0516 | [Longest Palindromic Subsequence](0516-longest-palindromic-subsequence/README.md) | Medium | String, Dynamic Programming |
 | 0543 | [Diameter of Binary Tree](0543-diameter-of-binary-tree/README.md) | Easy | Tree, Depth-First Search, Binary Tree, DP on Trees |
 | 0653 | [Two Sum IV - Input is a BST](0653-two-sum-iv-input-is-a-bst/README.md) | Easy | Hash Table, Two Pointers, Tree, Depth-First Search, Breadth-First Search, Binary Search Tree, Binary Tree |
 | 0709 | [To Lower Case](0709-to-lower-case/README.md) | Easy | String |
@@ -76,7 +77,7 @@
 | 1351 | [Count Negative Numbers in a Sorted Matrix](1351-count-negative-numbers-in-a-sorted-matrix/README.md) | Array, Binary Search, Matrix |
 | 1971 | [Find if Path Exists in Graph](1971-find-if-path-exists-in-graph/README.md) | Depth-First Search, Breadth-First Search, Union-Find, Graph Theory |
 
-### Medium (31)
+### Medium (32)
 
 | # | Title | Topics |
 | --- | --- | --- |
@@ -99,6 +100,7 @@
 | 0322 | [Coin Change](0322-coin-change/README.md) | Array, Dynamic Programming, Breadth-First Search, Knapsack Problem, Complete Knapsack |
 | 0451 | [Sort Characters By Frequency](0451-sort-characters-by-frequency/README.md) | Hash Table, String, Sorting, Heap (Priority Queue), Bucket Sort, Counting |
 | 0452 | [Minimum Number of Arrows to Burst Balloons](0452-minimum-number-of-arrows-to-burst-balloons/README.md) | Array, Greedy, Sorting |
+| 0516 | [Longest Palindromic Subsequence](0516-longest-palindromic-subsequence/README.md) | String, Dynamic Programming |
 | 0841 | [Keys and Rooms](0841-keys-and-rooms/README.md) | Depth-First Search, Breadth-First Search, Graph Theory |
 | 0948 | [Bag of Tokens](0948-bag-of-tokens/README.md) | Array, Two Pointers, Greedy, Sorting |
 | 0994 | [Rotting Oranges](0994-rotting-oranges/README.md) | Array, Breadth-First Search, Matrix |
@@ -317,7 +319,7 @@
 </details>
 
 <details>
-<summary>Dynamic Programming (11)</summary>
+<summary>Dynamic Programming (12)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -329,6 +331,7 @@
 | 0213 | [House Robber II](0213-house-robber-ii/README.md) | Medium |
 | 0300 | [Longest Increasing Subsequence](0300-longest-increasing-subsequence/README.md) | Medium |
 | 0322 | [Coin Change](0322-coin-change/README.md) | Medium |
+| 0516 | [Longest Palindromic Subsequence](0516-longest-palindromic-subsequence/README.md) | Medium |
 | 0746 | [Min Cost Climbing Stairs](0746-min-cost-climbing-stairs/README.md) | Easy |
 | 1137 | [N-th Tribonacci Number](1137-n-th-tribonacci-number/README.md) | Easy |
 | 1143 | [Longest Common Subsequence](1143-longest-common-subsequence/README.md) | Medium |
@@ -522,13 +525,14 @@
 </details>
 
 <details>
-<summary>String (5)</summary>
+<summary>String (6)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
 | 0091 | [Decode Ways](0091-decode-ways/README.md) | Medium |
 | 0242 | [Valid Anagram](0242-valid-anagram/README.md) | Easy |
 | 0451 | [Sort Characters By Frequency](0451-sort-characters-by-frequency/README.md) | Medium |
+| 0516 | [Longest Palindromic Subsequence](0516-longest-palindromic-subsequence/README.md) | Medium |
 | 0709 | [To Lower Case](0709-to-lower-case/README.md) | Easy |
 | 1143 | [Longest Common Subsequence](1143-longest-common-subsequence/README.md) | Medium |
 
@@ -576,7 +580,7 @@
 ## By Language
 
 <details>
-<summary>python3 (43)</summary>
+<summary>python3 (44)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -603,6 +607,7 @@
 | 0451 | [Sort Characters By Frequency](0451-sort-characters-by-frequency/README.md) | Medium |
 | 0452 | [Minimum Number of Arrows to Burst Balloons](0452-minimum-number-of-arrows-to-burst-balloons/README.md) | Medium |
 | 0501 | [Find Mode in Binary Search Tree](0501-find-mode-in-binary-search-tree/README.md) | Easy |
+| 0516 | [Longest Palindromic Subsequence](0516-longest-palindromic-subsequence/README.md) | Medium |
 | 0543 | [Diameter of Binary Tree](0543-diameter-of-binary-tree/README.md) | Easy |
 | 0653 | [Two Sum IV - Input is a BST](0653-two-sum-iv-input-is-a-bst/README.md) | Easy |
 | 0709 | [To Lower Case](0709-to-lower-case/README.md) | Easy |
@@ -630,6 +635,7 @@
 
 | # | Title | Difficulty | Solved On |
 | --- | --- | --- | --- |
+| 0516 | [Longest Palindromic Subsequence](0516-longest-palindromic-subsequence/README.md) | Medium | 2026-12-07 |
 | 1143 | [Longest Common Subsequence](1143-longest-common-subsequence/README.md) | Medium | 2026-12-07 |
 | 0063 | [Unique Paths II](0063-unique-paths-ii/README.md) | Medium | 2026-12-07 |
 | 0120 | [Triangle](0120-triangle/README.md) | Medium | 2026-12-07 |
@@ -644,4 +650,3 @@
 | 1962 | [Remove Stones to Minimize the Total](1962-remove-stones-to-minimize-the-total/README.md) | Medium | 2026-12-02 |
 | 0236 | [Lowest Common Ancestor of a Binary Tree](0236-lowest-common-ancestor-of-a-binary-tree/README.md) | Medium | 2026-12-02 |
 | 0543 | [Diameter of Binary Tree](0543-diameter-of-binary-tree/README.md) | Easy | 2026-12-02 |
-| 1008 | [Construct Binary Search Tree from Preorder Traversal](1008-construct-binary-search-tree-from-preorder-traversal/README.md) | Medium | 2026-12-01 |

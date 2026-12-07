@@ -1,0 +1,21 @@
+{
+  "platform": "leetcode",
+  "problemId": "516",
+  "frontendId": "516",
+  "title": "Longest Palindromic Subsequence",
+  "slug": "longest-palindromic-subsequence",
+  "difficulty": "Medium",
+  "topics": [
+    "String",
+    "Dynamic Programming"
+  ],
+  "companyTags": [],
+  "language": "python3",
+  "runtime": "1384 ms",
+  "memory": "44.3 MB",
+  "submissionId": "2211568527",
+  "acceptedAt": "2026-12-07T14:22:49.327Z",
+  "updatedAt": "2026-12-07T14:22:50.605Z",
+  "url": "https://leetcode.com/problems/longest-palindromic-subsequence/",
+  "version": 1
+}

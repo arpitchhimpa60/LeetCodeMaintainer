@@ -620,5 +620,18 @@
     ],
     "language": "python3",
     "acceptedAt": "2026-12-07T13:23:23.601Z"
+  },
+  {
+    "folderId": "leetcode/0516-longest-palindromic-subsequence",
+    "frontendId": "516",
+    "title": "Longest Palindromic Subsequence",
+    "slug": "longest-palindromic-subsequence",
+    "difficulty": "Medium",
+    "topics": [
+      "String",
+      "Dynamic Programming"
+    ],
+    "language": "python3",
+    "acceptedAt": "2026-12-07T14:22:49.327Z"
   }
 ]
