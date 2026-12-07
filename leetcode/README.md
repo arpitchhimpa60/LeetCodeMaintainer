@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-**38** problems solved — 11 Easy · 26 Medium · 1 Hard
+**39** problems solved — 11 Easy · 27 Medium · 1 Hard
 
 ## Contents
 
@@ -14,6 +14,7 @@
 
 | # | Title | Difficulty | Topics |
 | --- | --- | --- | --- |
+| 0057 | [Insert Interval](0057-insert-interval/README.md) | Medium | Array |
 | 0062 | [Unique Paths](0062-unique-paths/README.md) | Medium | Math, Dynamic Programming, Combinatorics |
 | 0063 | [Unique Paths II](0063-unique-paths-ii/README.md) | Medium | Array, Dynamic Programming, Matrix |
 | 0091 | [Decode Ways](0091-decode-ways/README.md) | Medium | String, Dynamic Programming |
@@ -71,10 +72,11 @@
 | 1351 | [Count Negative Numbers in a Sorted Matrix](1351-count-negative-numbers-in-a-sorted-matrix/README.md) | Array, Binary Search, Matrix |
 | 1971 | [Find if Path Exists in Graph](1971-find-if-path-exists-in-graph/README.md) | Depth-First Search, Breadth-First Search, Union-Find, Graph Theory |
 
-### Medium (26)
+### Medium (27)
 
 | # | Title | Topics |
 | --- | --- | --- |
+| 0057 | [Insert Interval](0057-insert-interval/README.md) | Array |
 | 0062 | [Unique Paths](0062-unique-paths/README.md) | Math, Dynamic Programming, Combinatorics |
 | 0063 | [Unique Paths II](0063-unique-paths-ii/README.md) | Array, Dynamic Programming, Matrix |
 | 0091 | [Decode Ways](0091-decode-ways/README.md) | String, Dynamic Programming |
@@ -111,10 +113,11 @@
 ## By Topic
 
 <details>
-<summary>Array (21)</summary>
+<summary>Array (22)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
+| 0057 | [Insert Interval](0057-insert-interval/README.md) | Medium |
 | 0063 | [Unique Paths II](0063-unique-paths-ii/README.md) | Medium |
 | 0134 | [Gas Station](0134-gas-station/README.md) | Medium |
 | 0200 | [Number of Islands](0200-number-of-islands/README.md) | Medium |
@@ -538,10 +541,11 @@
 ## By Language
 
 <details>
-<summary>python3 (38)</summary>
+<summary>python3 (39)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
+| 0057 | [Insert Interval](0057-insert-interval/README.md) | Medium |
 | 0062 | [Unique Paths](0062-unique-paths/README.md) | Medium |
 | 0063 | [Unique Paths II](0063-unique-paths-ii/README.md) | Medium |
 | 0091 | [Decode Ways](0091-decode-ways/README.md) | Medium |
@@ -587,6 +591,7 @@
 
 | # | Title | Difficulty | Solved On |
 | --- | --- | --- | --- |
+| 0057 | [Insert Interval](0057-insert-interval/README.md) | Medium | 2026-12-07 |
 | 0134 | [Gas Station](0134-gas-station/README.md) | Medium | 2026-12-07 |
 | 0213 | [House Robber II](0213-house-robber-ii/README.md) | Medium | 2026-12-06 |
 | 1137 | [N-th Tribonacci Number](1137-n-th-tribonacci-number/README.md) | Easy | 2026-12-04 |
@@ -601,4 +606,3 @@
 | 1254 | [Number of Closed Islands](1254-number-of-closed-islands/README.md) | Medium | 2026-11-23 |
 | 0300 | [Longest Increasing Subsequence](0300-longest-increasing-subsequence/README.md) | Medium | 2026-11-16 |
 | 0238 | [Product of Array Except Self](0238-product-of-array-except-self/README.md) | Medium | 2026-11-07 |
-| 0242 | [Valid Anagram](0242-valid-anagram/README.md) | Easy | 2026-11-04 |

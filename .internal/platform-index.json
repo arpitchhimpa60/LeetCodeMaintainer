@@ -37,6 +37,7 @@
     "leetcode/0342-power-of-four",
     "leetcode/1137-n-th-tribonacci-number",
     "leetcode/0213-house-robber-ii",
-    "leetcode/0134-gas-station"
+    "leetcode/0134-gas-station",
+    "leetcode/0057-insert-interval"
   ]
 }

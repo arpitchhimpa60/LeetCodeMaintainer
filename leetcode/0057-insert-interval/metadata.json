@@ -1,0 +1,20 @@
+{
+  "platform": "leetcode",
+  "problemId": "57",
+  "frontendId": "57",
+  "title": "Insert Interval",
+  "slug": "insert-interval",
+  "difficulty": "Medium",
+  "topics": [
+    "Array"
+  ],
+  "companyTags": [],
+  "language": "python3",
+  "runtime": "0 ms",
+  "memory": "21.3 MB",
+  "submissionId": "2211333332",
+  "acceptedAt": "2026-12-07T08:26:26.365Z",
+  "updatedAt": "2026-12-07T08:26:27.551Z",
+  "url": "https://leetcode.com/problems/insert-interval/",
+  "version": 1
+}

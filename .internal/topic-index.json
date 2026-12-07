@@ -69,7 +69,8 @@
     "leetcode/1008-construct-binary-search-tree-from-preorder-traversal",
     "leetcode/1962-remove-stones-to-minimize-the-total",
     "leetcode/0213-house-robber-ii",
-    "leetcode/0134-gas-station"
+    "leetcode/0134-gas-station",
+    "leetcode/0057-insert-interval"
   ],
   "Two Pointers": [
     "leetcode/0948-bag-of-tokens",

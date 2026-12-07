@@ -553,5 +553,17 @@
     ],
     "language": "python3",
     "acceptedAt": "2026-12-07T07:25:13.897Z"
+  },
+  {
+    "folderId": "leetcode/0057-insert-interval",
+    "frontendId": "57",
+    "title": "Insert Interval",
+    "slug": "insert-interval",
+    "difficulty": "Medium",
+    "topics": [
+      "Array"
+    ],
+    "language": "python3",
+    "acceptedAt": "2026-12-07T08:26:26.365Z"
   }
 ]
