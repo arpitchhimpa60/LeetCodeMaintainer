@@ -14,7 +14,8 @@
     "leetcode/0300-longest-increasing-subsequence",
     "leetcode/1137-n-th-tribonacci-number",
     "leetcode/0213-house-robber-ii",
-    "leetcode/0064-minimum-path-sum"
+    "leetcode/0064-minimum-path-sum",
+    "leetcode/0120-triangle"
   ],
   "Tree": [
     "leetcode/0102-binary-tree-level-order-traversal",
@@ -73,7 +74,8 @@
     "leetcode/0134-gas-station",
     "leetcode/0057-insert-interval",
     "leetcode/0056-merge-intervals",
-    "leetcode/0064-minimum-path-sum"
+    "leetcode/0064-minimum-path-sum",
+    "leetcode/0120-triangle"
   ],
   "Two Pointers": [
     "leetcode/0948-bag-of-tokens",

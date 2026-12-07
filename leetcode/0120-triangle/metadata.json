@@ -1,0 +1,21 @@
+{
+  "platform": "leetcode",
+  "problemId": "120",
+  "frontendId": "120",
+  "title": "Triangle",
+  "slug": "triangle",
+  "difficulty": "Medium",
+  "topics": [
+    "Array",
+    "Dynamic Programming"
+  ],
+  "companyTags": [],
+  "language": "python3",
+  "runtime": "3 ms",
+  "memory": "20.8 MB",
+  "submissionId": "2211454040",
+  "acceptedAt": "2026-12-07T11:22:56.961Z",
+  "updatedAt": "2026-12-07T11:22:58.116Z",
+  "url": "https://leetcode.com/problems/triangle/",
+  "version": 1
+}

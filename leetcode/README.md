@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-**41** problems solved — 11 Easy · 29 Medium · 1 Hard
+**42** problems solved — 11 Easy · 30 Medium · 1 Hard
 
 ## Contents
 
@@ -23,6 +23,7 @@
 | 0102 | [Binary Tree Level Order Traversal](0102-binary-tree-level-order-traversal/README.md) | Medium | Tree, Breadth-First Search, Binary Tree |
 | 0103 | [Binary Tree Zigzag Level Order Traversal](0103-binary-tree-zigzag-level-order-traversal/README.md) | Medium | Tree, Breadth-First Search, Binary Tree |
 | 0107 | [Binary Tree Level Order Traversal II](0107-binary-tree-level-order-traversal-ii/README.md) | Medium | Tree, Breadth-First Search, Binary Tree |
+| 0120 | [Triangle](0120-triangle/README.md) | Medium | Array, Dynamic Programming |
 | 0134 | [Gas Station](0134-gas-station/README.md) | Medium | Array, Greedy |
 | 0200 | [Number of Islands](0200-number-of-islands/README.md) | Medium | Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix |
 | 0213 | [House Robber II](0213-house-robber-ii/README.md) | Medium | Array, Dynamic Programming |
@@ -74,7 +75,7 @@
 | 1351 | [Count Negative Numbers in a Sorted Matrix](1351-count-negative-numbers-in-a-sorted-matrix/README.md) | Array, Binary Search, Matrix |
 | 1971 | [Find if Path Exists in Graph](1971-find-if-path-exists-in-graph/README.md) | Depth-First Search, Breadth-First Search, Union-Find, Graph Theory |
 
-### Medium (29)
+### Medium (30)
 
 | # | Title | Topics |
 | --- | --- | --- |
@@ -87,6 +88,7 @@
 | 0102 | [Binary Tree Level Order Traversal](0102-binary-tree-level-order-traversal/README.md) | Tree, Breadth-First Search, Binary Tree |
 | 0103 | [Binary Tree Zigzag Level Order Traversal](0103-binary-tree-zigzag-level-order-traversal/README.md) | Tree, Breadth-First Search, Binary Tree |
 | 0107 | [Binary Tree Level Order Traversal II](0107-binary-tree-level-order-traversal-ii/README.md) | Tree, Breadth-First Search, Binary Tree |
+| 0120 | [Triangle](0120-triangle/README.md) | Array, Dynamic Programming |
 | 0134 | [Gas Station](0134-gas-station/README.md) | Array, Greedy |
 | 0200 | [Number of Islands](0200-number-of-islands/README.md) | Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix |
 | 0213 | [House Robber II](0213-house-robber-ii/README.md) | Array, Dynamic Programming |
@@ -117,7 +119,7 @@
 ## By Topic
 
 <details>
-<summary>Array (24)</summary>
+<summary>Array (25)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -125,6 +127,7 @@
 | 0057 | [Insert Interval](0057-insert-interval/README.md) | Medium |
 | 0063 | [Unique Paths II](0063-unique-paths-ii/README.md) | Medium |
 | 0064 | [Minimum Path Sum](0064-minimum-path-sum/README.md) | Medium |
+| 0120 | [Triangle](0120-triangle/README.md) | Medium |
 | 0134 | [Gas Station](0134-gas-station/README.md) | Medium |
 | 0200 | [Number of Islands](0200-number-of-islands/README.md) | Medium |
 | 0213 | [House Robber II](0213-house-robber-ii/README.md) | Medium |
@@ -312,7 +315,7 @@
 </details>
 
 <details>
-<summary>Dynamic Programming (9)</summary>
+<summary>Dynamic Programming (10)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -320,6 +323,7 @@
 | 0063 | [Unique Paths II](0063-unique-paths-ii/README.md) | Medium |
 | 0064 | [Minimum Path Sum](0064-minimum-path-sum/README.md) | Medium |
 | 0091 | [Decode Ways](0091-decode-ways/README.md) | Medium |
+| 0120 | [Triangle](0120-triangle/README.md) | Medium |
 | 0213 | [House Robber II](0213-house-robber-ii/README.md) | Medium |
 | 0300 | [Longest Increasing Subsequence](0300-longest-increasing-subsequence/README.md) | Medium |
 | 0322 | [Coin Change](0322-coin-change/README.md) | Medium |
@@ -559,7 +563,7 @@
 ## By Language
 
 <details>
-<summary>python3 (41)</summary>
+<summary>python3 (42)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -572,6 +576,7 @@
 | 0102 | [Binary Tree Level Order Traversal](0102-binary-tree-level-order-traversal/README.md) | Medium |
 | 0103 | [Binary Tree Zigzag Level Order Traversal](0103-binary-tree-zigzag-level-order-traversal/README.md) | Medium |
 | 0107 | [Binary Tree Level Order Traversal II](0107-binary-tree-level-order-traversal-ii/README.md) | Medium |
+| 0120 | [Triangle](0120-triangle/README.md) | Medium |
 | 0134 | [Gas Station](0134-gas-station/README.md) | Medium |
 | 0200 | [Number of Islands](0200-number-of-islands/README.md) | Medium |
 | 0213 | [House Robber II](0213-house-robber-ii/README.md) | Medium |
@@ -611,6 +616,7 @@
 
 | # | Title | Difficulty | Solved On |
 | --- | --- | --- | --- |
+| 0120 | [Triangle](0120-triangle/README.md) | Medium | 2026-12-07 |
 | 0064 | [Minimum Path Sum](0064-minimum-path-sum/README.md) | Medium | 2026-12-07 |
 | 0056 | [Merge Intervals](0056-merge-intervals/README.md) | Medium | 2026-12-07 |
 | 0057 | [Insert Interval](0057-insert-interval/README.md) | Medium | 2026-12-07 |
@@ -625,4 +631,3 @@
 | 1008 | [Construct Binary Search Tree from Preorder Traversal](1008-construct-binary-search-tree-from-preorder-traversal/README.md) | Medium | 2026-12-01 |
 | 0653 | [Two Sum IV - Input is a BST](0653-two-sum-iv-input-is-a-bst/README.md) | Easy | 2026-12-01 |
 | 0994 | [Rotting Oranges](0994-rotting-oranges/README.md) | Medium | 2026-11-24 |
-| 1254 | [Number of Closed Islands](1254-number-of-closed-islands/README.md) | Medium | 2026-11-23 |
