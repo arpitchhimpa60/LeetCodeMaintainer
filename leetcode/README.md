@@ -641,9 +641,9 @@
 
 | # | Title | Difficulty | Solved On |
 | --- | --- | --- | --- |
+| 1143 | [Longest Common Subsequence](1143-longest-common-subsequence/README.md) | Medium | 2026-12-08 |
 | 0583 | [Delete Operation for Two Strings](0583-delete-operation-for-two-strings/README.md) | Medium | 2026-12-07 |
 | 0516 | [Longest Palindromic Subsequence](0516-longest-palindromic-subsequence/README.md) | Medium | 2026-12-07 |
-| 1143 | [Longest Common Subsequence](1143-longest-common-subsequence/README.md) | Medium | 2026-12-07 |
 | 0063 | [Unique Paths II](0063-unique-paths-ii/README.md) | Medium | 2026-12-07 |
 | 0120 | [Triangle](0120-triangle/README.md) | Medium | 2026-12-07 |
 | 0064 | [Minimum Path Sum](0064-minimum-path-sum/README.md) | Medium | 2026-12-07 |
