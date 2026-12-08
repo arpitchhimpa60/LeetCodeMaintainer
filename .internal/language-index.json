@@ -46,6 +46,7 @@
     "leetcode/0516-longest-palindromic-subsequence",
     "leetcode/0583-delete-operation-for-two-strings",
     "leetcode/1091-shortest-path-in-binary-matrix",
-    "leetcode/1020-number-of-enclaves"
+    "leetcode/1020-number-of-enclaves",
+    "leetcode/0130-surrounded-regions"
   ]
 }

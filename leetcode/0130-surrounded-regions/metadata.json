@@ -1,0 +1,24 @@
+{
+  "platform": "leetcode",
+  "problemId": "130",
+  "frontendId": "130",
+  "title": "Surrounded Regions",
+  "slug": "surrounded-regions",
+  "difficulty": "Medium",
+  "topics": [
+    "Array",
+    "Depth-First Search",
+    "Breadth-First Search",
+    "Union-Find",
+    "Matrix"
+  ],
+  "companyTags": [],
+  "language": "python3",
+  "runtime": "4 ms",
+  "memory": "22.2 MB",
+  "submissionId": "2212097085",
+  "acceptedAt": "2026-12-08T06:53:52.104Z",
+  "updatedAt": "2026-12-08T06:53:53.001Z",
+  "url": "https://leetcode.com/problems/surrounded-regions/",
+  "version": 1
+}

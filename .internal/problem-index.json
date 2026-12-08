@@ -677,5 +677,21 @@
     ],
     "language": "python3",
     "acceptedAt": "2026-12-08T06:41:52.583Z"
+  },
+  {
+    "folderId": "leetcode/0130-surrounded-regions",
+    "frontendId": "130",
+    "title": "Surrounded Regions",
+    "slug": "surrounded-regions",
+    "difficulty": "Medium",
+    "topics": [
+      "Array",
+      "Depth-First Search",
+      "Breadth-First Search",
+      "Union-Find",
+      "Matrix"
+    ],
+    "language": "python3",
+    "acceptedAt": "2026-12-08T06:53:52.104Z"
   }
 ]

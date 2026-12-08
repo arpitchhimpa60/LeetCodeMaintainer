@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-**47** problems solved — 11 Easy · 35 Medium · 1 Hard
+**48** problems solved — 11 Easy · 36 Medium · 1 Hard
 
 ## Contents
 
@@ -24,6 +24,7 @@
 | 0103 | [Binary Tree Zigzag Level Order Traversal](0103-binary-tree-zigzag-level-order-traversal/README.md) | Medium | Tree, Breadth-First Search, Binary Tree |
 | 0107 | [Binary Tree Level Order Traversal II](0107-binary-tree-level-order-traversal-ii/README.md) | Medium | Tree, Breadth-First Search, Binary Tree |
 | 0120 | [Triangle](0120-triangle/README.md) | Medium | Array, Dynamic Programming |
+| 0130 | [Surrounded Regions](0130-surrounded-regions/README.md) | Medium | Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix |
 | 0134 | [Gas Station](0134-gas-station/README.md) | Medium | Array, Greedy |
 | 0200 | [Number of Islands](0200-number-of-islands/README.md) | Medium | Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix |
 | 0213 | [House Robber II](0213-house-robber-ii/README.md) | Medium | Array, Dynamic Programming |
@@ -80,7 +81,7 @@
 | 1351 | [Count Negative Numbers in a Sorted Matrix](1351-count-negative-numbers-in-a-sorted-matrix/README.md) | Array, Binary Search, Matrix |
 | 1971 | [Find if Path Exists in Graph](1971-find-if-path-exists-in-graph/README.md) | Depth-First Search, Breadth-First Search, Union-Find, Graph Theory |
 
-### Medium (35)
+### Medium (36)
 
 | # | Title | Topics |
 | --- | --- | --- |
@@ -94,6 +95,7 @@
 | 0103 | [Binary Tree Zigzag Level Order Traversal](0103-binary-tree-zigzag-level-order-traversal/README.md) | Tree, Breadth-First Search, Binary Tree |
 | 0107 | [Binary Tree Level Order Traversal II](0107-binary-tree-level-order-traversal-ii/README.md) | Tree, Breadth-First Search, Binary Tree |
 | 0120 | [Triangle](0120-triangle/README.md) | Array, Dynamic Programming |
+| 0130 | [Surrounded Regions](0130-surrounded-regions/README.md) | Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix |
 | 0134 | [Gas Station](0134-gas-station/README.md) | Array, Greedy |
 | 0200 | [Number of Islands](0200-number-of-islands/README.md) | Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix |
 | 0213 | [House Robber II](0213-house-robber-ii/README.md) | Array, Dynamic Programming |
@@ -129,7 +131,7 @@
 ## By Topic
 
 <details>
-<summary>Array (27)</summary>
+<summary>Array (28)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -138,6 +140,7 @@
 | 0063 | [Unique Paths II](0063-unique-paths-ii/README.md) | Medium |
 | 0064 | [Minimum Path Sum](0064-minimum-path-sum/README.md) | Medium |
 | 0120 | [Triangle](0120-triangle/README.md) | Medium |
+| 0130 | [Surrounded Regions](0130-surrounded-regions/README.md) | Medium |
 | 0134 | [Gas Station](0134-gas-station/README.md) | Medium |
 | 0200 | [Number of Islands](0200-number-of-islands/README.md) | Medium |
 | 0213 | [House Robber II](0213-house-robber-ii/README.md) | Medium |
@@ -219,13 +222,14 @@
 </details>
 
 <details>
-<summary>Breadth-First Search (13)</summary>
+<summary>Breadth-First Search (14)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
 | 0102 | [Binary Tree Level Order Traversal](0102-binary-tree-level-order-traversal/README.md) | Medium |
 | 0103 | [Binary Tree Zigzag Level Order Traversal](0103-binary-tree-zigzag-level-order-traversal/README.md) | Medium |
 | 0107 | [Binary Tree Level Order Traversal II](0107-binary-tree-level-order-traversal-ii/README.md) | Medium |
+| 0130 | [Surrounded Regions](0130-surrounded-regions/README.md) | Medium |
 | 0200 | [Number of Islands](0200-number-of-islands/README.md) | Medium |
 | 0322 | [Coin Change](0322-coin-change/README.md) | Medium |
 | 0653 | [Two Sum IV - Input is a BST](0653-two-sum-iv-input-is-a-bst/README.md) | Easy |
@@ -294,10 +298,11 @@
 </details>
 
 <details>
-<summary>Depth-First Search (10)</summary>
+<summary>Depth-First Search (11)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
+| 0130 | [Surrounded Regions](0130-surrounded-regions/README.md) | Medium |
 | 0200 | [Number of Islands](0200-number-of-islands/README.md) | Medium |
 | 0236 | [Lowest Common Ancestor of a Binary Tree](0236-lowest-common-ancestor-of-a-binary-tree/README.md) | Medium |
 | 0501 | [Find Mode in Binary Search Tree](0501-find-mode-in-binary-search-tree/README.md) | Easy |
@@ -451,12 +456,13 @@
 </details>
 
 <details>
-<summary>Matrix (9)</summary>
+<summary>Matrix (10)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
 | 0063 | [Unique Paths II](0063-unique-paths-ii/README.md) | Medium |
 | 0064 | [Minimum Path Sum](0064-minimum-path-sum/README.md) | Medium |
+| 0130 | [Surrounded Regions](0130-surrounded-regions/README.md) | Medium |
 | 0200 | [Number of Islands](0200-number-of-islands/README.md) | Medium |
 | 0733 | [Flood Fill](0733-flood-fill/README.md) | Easy |
 | 0994 | [Rotting Oranges](0994-rotting-oranges/README.md) | Medium |
@@ -583,10 +589,11 @@
 </details>
 
 <details>
-<summary>Union-Find (4)</summary>
+<summary>Union-Find (5)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
+| 0130 | [Surrounded Regions](0130-surrounded-regions/README.md) | Medium |
 | 0200 | [Number of Islands](0200-number-of-islands/README.md) | Medium |
 | 1020 | [Number of Enclaves](1020-number-of-enclaves/README.md) | Medium |
 | 1254 | [Number of Closed Islands](1254-number-of-closed-islands/README.md) | Medium |
@@ -597,7 +604,7 @@
 ## By Language
 
 <details>
-<summary>python3 (47)</summary>
+<summary>python3 (48)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -611,6 +618,7 @@
 | 0103 | [Binary Tree Zigzag Level Order Traversal](0103-binary-tree-zigzag-level-order-traversal/README.md) | Medium |
 | 0107 | [Binary Tree Level Order Traversal II](0107-binary-tree-level-order-traversal-ii/README.md) | Medium |
 | 0120 | [Triangle](0120-triangle/README.md) | Medium |
+| 0130 | [Surrounded Regions](0130-surrounded-regions/README.md) | Medium |
 | 0134 | [Gas Station](0134-gas-station/README.md) | Medium |
 | 0200 | [Number of Islands](0200-number-of-islands/README.md) | Medium |
 | 0213 | [House Robber II](0213-house-robber-ii/README.md) | Medium |
@@ -655,6 +663,7 @@
 
 | # | Title | Difficulty | Solved On |
 | --- | --- | --- | --- |
+| 0130 | [Surrounded Regions](0130-surrounded-regions/README.md) | Medium | 2026-12-08 |
 | 1020 | [Number of Enclaves](1020-number-of-enclaves/README.md) | Medium | 2026-12-08 |
 | 1091 | [Shortest Path in Binary Matrix](1091-shortest-path-in-binary-matrix/README.md) | Medium | 2026-12-08 |
 | 1143 | [Longest Common Subsequence](1143-longest-common-subsequence/README.md) | Medium | 2026-12-08 |
@@ -669,4 +678,3 @@
 | 0213 | [House Robber II](0213-house-robber-ii/README.md) | Medium | 2026-12-06 |
 | 1137 | [N-th Tribonacci Number](1137-n-th-tribonacci-number/README.md) | Easy | 2026-12-04 |
 | 0342 | [Power of Four](0342-power-of-four/README.md) | Easy | 2026-12-03 |
-| 0295 | [Find Median from Data Stream](0295-find-median-from-data-stream/README.md) | Hard | 2026-12-02 |
