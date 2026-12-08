@@ -45,7 +45,8 @@
     "leetcode/1254-number-of-closed-islands",
     "leetcode/0994-rotting-oranges",
     "leetcode/0653-two-sum-iv-input-is-a-bst",
-    "leetcode/1091-shortest-path-in-binary-matrix"
+    "leetcode/1091-shortest-path-in-binary-matrix",
+    "leetcode/1020-number-of-enclaves"
   ],
   "Binary Tree": [
     "leetcode/0102-binary-tree-level-order-traversal",
@@ -83,7 +84,8 @@
     "leetcode/0056-merge-intervals",
     "leetcode/0064-minimum-path-sum",
     "leetcode/0120-triangle",
-    "leetcode/1091-shortest-path-in-binary-matrix"
+    "leetcode/1091-shortest-path-in-binary-matrix",
+    "leetcode/1020-number-of-enclaves"
   ],
   "Two Pointers": [
     "leetcode/0948-bag-of-tokens",
@@ -129,7 +131,8 @@
     "leetcode/1254-number-of-closed-islands",
     "leetcode/0653-two-sum-iv-input-is-a-bst",
     "leetcode/0543-diameter-of-binary-tree",
-    "leetcode/0236-lowest-common-ancestor-of-a-binary-tree"
+    "leetcode/0236-lowest-common-ancestor-of-a-binary-tree",
+    "leetcode/1020-number-of-enclaves"
   ],
   "Binary Search Tree": [
     "leetcode/0501-find-mode-in-binary-search-tree",
@@ -170,12 +173,14 @@
     "leetcode/1254-number-of-closed-islands",
     "leetcode/0994-rotting-oranges",
     "leetcode/0064-minimum-path-sum",
-    "leetcode/1091-shortest-path-in-binary-matrix"
+    "leetcode/1091-shortest-path-in-binary-matrix",
+    "leetcode/1020-number-of-enclaves"
   ],
   "Union-Find": [
     "leetcode/1971-find-if-path-exists-in-graph",
     "leetcode/0200-number-of-islands",
-    "leetcode/1254-number-of-closed-islands"
+    "leetcode/1254-number-of-closed-islands",
+    "leetcode/1020-number-of-enclaves"
   ],
   "Graph Theory": [
     "leetcode/1971-find-if-path-exists-in-graph",

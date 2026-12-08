@@ -661,5 +661,21 @@
     ],
     "language": "python3",
     "acceptedAt": "2026-12-08T06:27:37.966Z"
+  },
+  {
+    "folderId": "leetcode/1020-number-of-enclaves",
+    "frontendId": "1020",
+    "title": "Number of Enclaves",
+    "slug": "number-of-enclaves",
+    "difficulty": "Medium",
+    "topics": [
+      "Array",
+      "Depth-First Search",
+      "Breadth-First Search",
+      "Union-Find",
+      "Matrix"
+    ],
+    "language": "python3",
+    "acceptedAt": "2026-12-08T06:41:52.583Z"
   }
 ]

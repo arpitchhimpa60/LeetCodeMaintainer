@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-**46** problems solved — 11 Easy · 34 Medium · 1 Hard
+**47** problems solved — 11 Easy · 35 Medium · 1 Hard
 
 ## Contents
 
@@ -48,6 +48,7 @@
 | 0948 | [Bag of Tokens](0948-bag-of-tokens/README.md) | Medium | Array, Two Pointers, Greedy, Sorting |
 | 0994 | [Rotting Oranges](0994-rotting-oranges/README.md) | Medium | Array, Breadth-First Search, Matrix |
 | 1008 | [Construct Binary Search Tree from Preorder Traversal](1008-construct-binary-search-tree-from-preorder-traversal/README.md) | Medium | Array, Stack, Tree, Binary Search Tree, Monotonic Stack, Binary Tree |
+| 1020 | [Number of Enclaves](1020-number-of-enclaves/README.md) | Medium | Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix |
 | 1091 | [Shortest Path in Binary Matrix](1091-shortest-path-in-binary-matrix/README.md) | Medium | Array, Breadth-First Search, Matrix |
 | 1137 | [N-th Tribonacci Number](1137-n-th-tribonacci-number/README.md) | Easy | Math, Dynamic Programming, Memoization |
 | 1143 | [Longest Common Subsequence](1143-longest-common-subsequence/README.md) | Medium | String, Dynamic Programming, Longest Common Subsequence |
@@ -79,7 +80,7 @@
 | 1351 | [Count Negative Numbers in a Sorted Matrix](1351-count-negative-numbers-in-a-sorted-matrix/README.md) | Array, Binary Search, Matrix |
 | 1971 | [Find if Path Exists in Graph](1971-find-if-path-exists-in-graph/README.md) | Depth-First Search, Breadth-First Search, Union-Find, Graph Theory |
 
-### Medium (34)
+### Medium (35)
 
 | # | Title | Topics |
 | --- | --- | --- |
@@ -108,6 +109,7 @@
 | 0948 | [Bag of Tokens](0948-bag-of-tokens/README.md) | Array, Two Pointers, Greedy, Sorting |
 | 0994 | [Rotting Oranges](0994-rotting-oranges/README.md) | Array, Breadth-First Search, Matrix |
 | 1008 | [Construct Binary Search Tree from Preorder Traversal](1008-construct-binary-search-tree-from-preorder-traversal/README.md) | Array, Stack, Tree, Binary Search Tree, Monotonic Stack, Binary Tree |
+| 1020 | [Number of Enclaves](1020-number-of-enclaves/README.md) | Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix |
 | 1091 | [Shortest Path in Binary Matrix](1091-shortest-path-in-binary-matrix/README.md) | Array, Breadth-First Search, Matrix |
 | 1143 | [Longest Common Subsequence](1143-longest-common-subsequence/README.md) | String, Dynamic Programming, Longest Common Subsequence |
 | 1254 | [Number of Closed Islands](1254-number-of-closed-islands/README.md) | Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix |
@@ -127,7 +129,7 @@
 ## By Topic
 
 <details>
-<summary>Array (26)</summary>
+<summary>Array (27)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -148,6 +150,7 @@
 | 0948 | [Bag of Tokens](0948-bag-of-tokens/README.md) | Medium |
 | 0994 | [Rotting Oranges](0994-rotting-oranges/README.md) | Medium |
 | 1008 | [Construct Binary Search Tree from Preorder Traversal](1008-construct-binary-search-tree-from-preorder-traversal/README.md) | Medium |
+| 1020 | [Number of Enclaves](1020-number-of-enclaves/README.md) | Medium |
 | 1091 | [Shortest Path in Binary Matrix](1091-shortest-path-in-binary-matrix/README.md) | Medium |
 | 1254 | [Number of Closed Islands](1254-number-of-closed-islands/README.md) | Medium |
 | 1338 | [Reduce Array Size to The Half](1338-reduce-array-size-to-the-half/README.md) | Medium |
@@ -216,7 +219,7 @@
 </details>
 
 <details>
-<summary>Breadth-First Search (12)</summary>
+<summary>Breadth-First Search (13)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -229,6 +232,7 @@
 | 0733 | [Flood Fill](0733-flood-fill/README.md) | Easy |
 | 0841 | [Keys and Rooms](0841-keys-and-rooms/README.md) | Medium |
 | 0994 | [Rotting Oranges](0994-rotting-oranges/README.md) | Medium |
+| 1020 | [Number of Enclaves](1020-number-of-enclaves/README.md) | Medium |
 | 1091 | [Shortest Path in Binary Matrix](1091-shortest-path-in-binary-matrix/README.md) | Medium |
 | 1254 | [Number of Closed Islands](1254-number-of-closed-islands/README.md) | Medium |
 | 1971 | [Find if Path Exists in Graph](1971-find-if-path-exists-in-graph/README.md) | Easy |
@@ -290,7 +294,7 @@
 </details>
 
 <details>
-<summary>Depth-First Search (9)</summary>
+<summary>Depth-First Search (10)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -301,6 +305,7 @@
 | 0653 | [Two Sum IV - Input is a BST](0653-two-sum-iv-input-is-a-bst/README.md) | Easy |
 | 0733 | [Flood Fill](0733-flood-fill/README.md) | Easy |
 | 0841 | [Keys and Rooms](0841-keys-and-rooms/README.md) | Medium |
+| 1020 | [Number of Enclaves](1020-number-of-enclaves/README.md) | Medium |
 | 1254 | [Number of Closed Islands](1254-number-of-closed-islands/README.md) | Medium |
 | 1971 | [Find if Path Exists in Graph](1971-find-if-path-exists-in-graph/README.md) | Easy |
 
@@ -446,7 +451,7 @@
 </details>
 
 <details>
-<summary>Matrix (8)</summary>
+<summary>Matrix (9)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -455,6 +460,7 @@
 | 0200 | [Number of Islands](0200-number-of-islands/README.md) | Medium |
 | 0733 | [Flood Fill](0733-flood-fill/README.md) | Easy |
 | 0994 | [Rotting Oranges](0994-rotting-oranges/README.md) | Medium |
+| 1020 | [Number of Enclaves](1020-number-of-enclaves/README.md) | Medium |
 | 1091 | [Shortest Path in Binary Matrix](1091-shortest-path-in-binary-matrix/README.md) | Medium |
 | 1254 | [Number of Closed Islands](1254-number-of-closed-islands/README.md) | Medium |
 | 1351 | [Count Negative Numbers in a Sorted Matrix](1351-count-negative-numbers-in-a-sorted-matrix/README.md) | Easy |
@@ -577,11 +583,12 @@
 </details>
 
 <details>
-<summary>Union-Find (3)</summary>
+<summary>Union-Find (4)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
 | 0200 | [Number of Islands](0200-number-of-islands/README.md) | Medium |
+| 1020 | [Number of Enclaves](1020-number-of-enclaves/README.md) | Medium |
 | 1254 | [Number of Closed Islands](1254-number-of-closed-islands/README.md) | Medium |
 | 1971 | [Find if Path Exists in Graph](1971-find-if-path-exists-in-graph/README.md) | Easy |
 
@@ -590,7 +597,7 @@
 ## By Language
 
 <details>
-<summary>python3 (46)</summary>
+<summary>python3 (47)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -628,6 +635,7 @@
 | 0948 | [Bag of Tokens](0948-bag-of-tokens/README.md) | Medium |
 | 0994 | [Rotting Oranges](0994-rotting-oranges/README.md) | Medium |
 | 1008 | [Construct Binary Search Tree from Preorder Traversal](1008-construct-binary-search-tree-from-preorder-traversal/README.md) | Medium |
+| 1020 | [Number of Enclaves](1020-number-of-enclaves/README.md) | Medium |
 | 1091 | [Shortest Path in Binary Matrix](1091-shortest-path-in-binary-matrix/README.md) | Medium |
 | 1137 | [N-th Tribonacci Number](1137-n-th-tribonacci-number/README.md) | Easy |
 | 1143 | [Longest Common Subsequence](1143-longest-common-subsequence/README.md) | Medium |
@@ -647,6 +655,7 @@
 
 | # | Title | Difficulty | Solved On |
 | --- | --- | --- | --- |
+| 1020 | [Number of Enclaves](1020-number-of-enclaves/README.md) | Medium | 2026-12-08 |
 | 1091 | [Shortest Path in Binary Matrix](1091-shortest-path-in-binary-matrix/README.md) | Medium | 2026-12-08 |
 | 1143 | [Longest Common Subsequence](1143-longest-common-subsequence/README.md) | Medium | 2026-12-08 |
 | 0583 | [Delete Operation for Two Strings](0583-delete-operation-for-two-strings/README.md) | Medium | 2026-12-07 |
@@ -661,4 +670,3 @@
 | 1137 | [N-th Tribonacci Number](1137-n-th-tribonacci-number/README.md) | Easy | 2026-12-04 |
 | 0342 | [Power of Four](0342-power-of-four/README.md) | Easy | 2026-12-03 |
 | 0295 | [Find Median from Data Stream](0295-find-median-from-data-stream/README.md) | Hard | 2026-12-02 |
-| 1962 | [Remove Stones to Minimize the Total](1962-remove-stones-to-minimize-the-total/README.md) | Medium | 2026-12-02 |
