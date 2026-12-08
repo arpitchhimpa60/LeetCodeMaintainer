@@ -1,0 +1,22 @@
+{
+  "platform": "leetcode",
+  "problemId": "1171",
+  "frontendId": "1091",
+  "title": "Shortest Path in Binary Matrix",
+  "slug": "shortest-path-in-binary-matrix",
+  "difficulty": "Medium",
+  "topics": [
+    "Array",
+    "Breadth-First Search",
+    "Matrix"
+  ],
+  "companyTags": [],
+  "language": "python3",
+  "runtime": "143 ms",
+  "memory": "19.5 MB",
+  "submissionId": "2212074057",
+  "acceptedAt": "2026-12-08T06:27:37.966Z",
+  "updatedAt": "2026-12-08T06:27:39.319Z",
+  "url": "https://leetcode.com/problems/shortest-path-in-binary-matrix/",
+  "version": 1
+}

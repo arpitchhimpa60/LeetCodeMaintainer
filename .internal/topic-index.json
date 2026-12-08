@@ -44,7 +44,8 @@
     "leetcode/0200-number-of-islands",
     "leetcode/1254-number-of-closed-islands",
     "leetcode/0994-rotting-oranges",
-    "leetcode/0653-two-sum-iv-input-is-a-bst"
+    "leetcode/0653-two-sum-iv-input-is-a-bst",
+    "leetcode/1091-shortest-path-in-binary-matrix"
   ],
   "Binary Tree": [
     "leetcode/0102-binary-tree-level-order-traversal",
@@ -81,7 +82,8 @@
     "leetcode/0057-insert-interval",
     "leetcode/0056-merge-intervals",
     "leetcode/0064-minimum-path-sum",
-    "leetcode/0120-triangle"
+    "leetcode/0120-triangle",
+    "leetcode/1091-shortest-path-in-binary-matrix"
   ],
   "Two Pointers": [
     "leetcode/0948-bag-of-tokens",
@@ -167,7 +169,8 @@
     "leetcode/0063-unique-paths-ii",
     "leetcode/1254-number-of-closed-islands",
     "leetcode/0994-rotting-oranges",
-    "leetcode/0064-minimum-path-sum"
+    "leetcode/0064-minimum-path-sum",
+    "leetcode/1091-shortest-path-in-binary-matrix"
   ],
   "Union-Find": [
     "leetcode/1971-find-if-path-exists-in-graph",
