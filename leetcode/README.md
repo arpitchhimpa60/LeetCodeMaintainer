@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-**48** problems solved — 11 Easy · 36 Medium · 1 Hard
+**49** problems solved — 11 Easy · 37 Medium · 1 Hard
 
 ## Contents
 
@@ -56,6 +56,7 @@
 | 1254 | [Number of Closed Islands](1254-number-of-closed-islands/README.md) | Medium | Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix |
 | 1338 | [Reduce Array Size to The Half](1338-reduce-array-size-to-the-half/README.md) | Medium | Array, Hash Table, Greedy, Sorting, Heap (Priority Queue) |
 | 1351 | [Count Negative Numbers in a Sorted Matrix](1351-count-negative-numbers-in-a-sorted-matrix/README.md) | Easy | Array, Binary Search, Matrix |
+| 1631 | [Path With Minimum Effort](1631-path-with-minimum-effort/README.md) | Medium | Array, Binary Search, Depth-First Search, Breadth-First Search, Union-Find, Heap (Priority Queue), Matrix, Dijkstra's Algorithm |
 | 1833 | [Maximum Ice Cream Bars](1833-maximum-ice-cream-bars/README.md) | Medium | Array, Greedy, Sorting, Counting Sort |
 | 1877 | [Minimize Maximum Pair Sum in Array](1877-minimize-maximum-pair-sum-in-array/README.md) | Medium | Array, Two Pointers, Greedy, Sorting |
 | 1962 | [Remove Stones to Minimize the Total](1962-remove-stones-to-minimize-the-total/README.md) | Medium | Array, Greedy, Heap (Priority Queue) |
@@ -81,7 +82,7 @@
 | 1351 | [Count Negative Numbers in a Sorted Matrix](1351-count-negative-numbers-in-a-sorted-matrix/README.md) | Array, Binary Search, Matrix |
 | 1971 | [Find if Path Exists in Graph](1971-find-if-path-exists-in-graph/README.md) | Depth-First Search, Breadth-First Search, Union-Find, Graph Theory |
 
-### Medium (36)
+### Medium (37)
 
 | # | Title | Topics |
 | --- | --- | --- |
@@ -116,6 +117,7 @@
 | 1143 | [Longest Common Subsequence](1143-longest-common-subsequence/README.md) | String, Dynamic Programming, Longest Common Subsequence |
 | 1254 | [Number of Closed Islands](1254-number-of-closed-islands/README.md) | Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix |
 | 1338 | [Reduce Array Size to The Half](1338-reduce-array-size-to-the-half/README.md) | Array, Hash Table, Greedy, Sorting, Heap (Priority Queue) |
+| 1631 | [Path With Minimum Effort](1631-path-with-minimum-effort/README.md) | Array, Binary Search, Depth-First Search, Breadth-First Search, Union-Find, Heap (Priority Queue), Matrix, Dijkstra's Algorithm |
 | 1833 | [Maximum Ice Cream Bars](1833-maximum-ice-cream-bars/README.md) | Array, Greedy, Sorting, Counting Sort |
 | 1877 | [Minimize Maximum Pair Sum in Array](1877-minimize-maximum-pair-sum-in-array/README.md) | Array, Two Pointers, Greedy, Sorting |
 | 1962 | [Remove Stones to Minimize the Total](1962-remove-stones-to-minimize-the-total/README.md) | Array, Greedy, Heap (Priority Queue) |
@@ -131,7 +133,7 @@
 ## By Topic
 
 <details>
-<summary>Array (28)</summary>
+<summary>Array (29)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -158,6 +160,7 @@
 | 1254 | [Number of Closed Islands](1254-number-of-closed-islands/README.md) | Medium |
 | 1338 | [Reduce Array Size to The Half](1338-reduce-array-size-to-the-half/README.md) | Medium |
 | 1351 | [Count Negative Numbers in a Sorted Matrix](1351-count-negative-numbers-in-a-sorted-matrix/README.md) | Easy |
+| 1631 | [Path With Minimum Effort](1631-path-with-minimum-effort/README.md) | Medium |
 | 1833 | [Maximum Ice Cream Bars](1833-maximum-ice-cream-bars/README.md) | Medium |
 | 1877 | [Minimize Maximum Pair Sum in Array](1877-minimize-maximum-pair-sum-in-array/README.md) | Medium |
 | 1962 | [Remove Stones to Minimize the Total](1962-remove-stones-to-minimize-the-total/README.md) | Medium |
@@ -176,12 +179,13 @@
 </details>
 
 <details>
-<summary>Binary Search (2)</summary>
+<summary>Binary Search (3)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
 | 0300 | [Longest Increasing Subsequence](0300-longest-increasing-subsequence/README.md) | Medium |
 | 1351 | [Count Negative Numbers in a Sorted Matrix](1351-count-negative-numbers-in-a-sorted-matrix/README.md) | Easy |
+| 1631 | [Path With Minimum Effort](1631-path-with-minimum-effort/README.md) | Medium |
 
 </details>
 
@@ -222,7 +226,7 @@
 </details>
 
 <details>
-<summary>Breadth-First Search (14)</summary>
+<summary>Breadth-First Search (15)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -239,6 +243,7 @@
 | 1020 | [Number of Enclaves](1020-number-of-enclaves/README.md) | Medium |
 | 1091 | [Shortest Path in Binary Matrix](1091-shortest-path-in-binary-matrix/README.md) | Medium |
 | 1254 | [Number of Closed Islands](1254-number-of-closed-islands/README.md) | Medium |
+| 1631 | [Path With Minimum Effort](1631-path-with-minimum-effort/README.md) | Medium |
 | 1971 | [Find if Path Exists in Graph](1971-find-if-path-exists-in-graph/README.md) | Easy |
 
 </details>
@@ -298,7 +303,7 @@
 </details>
 
 <details>
-<summary>Depth-First Search (11)</summary>
+<summary>Depth-First Search (12)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -312,6 +317,7 @@
 | 0841 | [Keys and Rooms](0841-keys-and-rooms/README.md) | Medium |
 | 1020 | [Number of Enclaves](1020-number-of-enclaves/README.md) | Medium |
 | 1254 | [Number of Closed Islands](1254-number-of-closed-islands/README.md) | Medium |
+| 1631 | [Path With Minimum Effort](1631-path-with-minimum-effort/README.md) | Medium |
 | 1971 | [Find if Path Exists in Graph](1971-find-if-path-exists-in-graph/README.md) | Easy |
 
 </details>
@@ -322,6 +328,15 @@
 | # | Title | Difficulty |
 | --- | --- | --- |
 | 0295 | [Find Median from Data Stream](0295-find-median-from-data-stream/README.md) | Hard |
+
+</details>
+
+<details>
+<summary>Dijkstra's Algorithm (1)</summary>
+
+| # | Title | Difficulty |
+| --- | --- | --- |
+| 1631 | [Path With Minimum Effort](1631-path-with-minimum-effort/README.md) | Medium |
 
 </details>
 
@@ -395,13 +410,14 @@
 </details>
 
 <details>
-<summary>Heap (Priority Queue) (5)</summary>
+<summary>Heap (Priority Queue) (6)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
 | 0295 | [Find Median from Data Stream](0295-find-median-from-data-stream/README.md) | Hard |
 | 0451 | [Sort Characters By Frequency](0451-sort-characters-by-frequency/README.md) | Medium |
 | 1338 | [Reduce Array Size to The Half](1338-reduce-array-size-to-the-half/README.md) | Medium |
+| 1631 | [Path With Minimum Effort](1631-path-with-minimum-effort/README.md) | Medium |
 | 1962 | [Remove Stones to Minimize the Total](1962-remove-stones-to-minimize-the-total/README.md) | Medium |
 | 2208 | [Minimum Operations to Halve Array Sum](2208-minimum-operations-to-halve-array-sum/README.md) | Medium |
 
@@ -456,7 +472,7 @@
 </details>
 
 <details>
-<summary>Matrix (10)</summary>
+<summary>Matrix (11)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -470,6 +486,7 @@
 | 1091 | [Shortest Path in Binary Matrix](1091-shortest-path-in-binary-matrix/README.md) | Medium |
 | 1254 | [Number of Closed Islands](1254-number-of-closed-islands/README.md) | Medium |
 | 1351 | [Count Negative Numbers in a Sorted Matrix](1351-count-negative-numbers-in-a-sorted-matrix/README.md) | Easy |
+| 1631 | [Path With Minimum Effort](1631-path-with-minimum-effort/README.md) | Medium |
 
 </details>
 
@@ -589,7 +606,7 @@
 </details>
 
 <details>
-<summary>Union-Find (5)</summary>
+<summary>Union-Find (6)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -597,6 +614,7 @@
 | 0200 | [Number of Islands](0200-number-of-islands/README.md) | Medium |
 | 1020 | [Number of Enclaves](1020-number-of-enclaves/README.md) | Medium |
 | 1254 | [Number of Closed Islands](1254-number-of-closed-islands/README.md) | Medium |
+| 1631 | [Path With Minimum Effort](1631-path-with-minimum-effort/README.md) | Medium |
 | 1971 | [Find if Path Exists in Graph](1971-find-if-path-exists-in-graph/README.md) | Easy |
 
 </details>
@@ -604,7 +622,7 @@
 ## By Language
 
 <details>
-<summary>python3 (48)</summary>
+<summary>python3 (49)</summary>
 
 | # | Title | Difficulty |
 | --- | --- | --- |
@@ -650,6 +668,7 @@
 | 1254 | [Number of Closed Islands](1254-number-of-closed-islands/README.md) | Medium |
 | 1338 | [Reduce Array Size to The Half](1338-reduce-array-size-to-the-half/README.md) | Medium |
 | 1351 | [Count Negative Numbers in a Sorted Matrix](1351-count-negative-numbers-in-a-sorted-matrix/README.md) | Easy |
+| 1631 | [Path With Minimum Effort](1631-path-with-minimum-effort/README.md) | Medium |
 | 1833 | [Maximum Ice Cream Bars](1833-maximum-ice-cream-bars/README.md) | Medium |
 | 1877 | [Minimize Maximum Pair Sum in Array](1877-minimize-maximum-pair-sum-in-array/README.md) | Medium |
 | 1962 | [Remove Stones to Minimize the Total](1962-remove-stones-to-minimize-the-total/README.md) | Medium |
@@ -663,6 +682,7 @@
 
 | # | Title | Difficulty | Solved On |
 | --- | --- | --- | --- |
+| 1631 | [Path With Minimum Effort](1631-path-with-minimum-effort/README.md) | Medium | 2026-12-08 |
 | 0130 | [Surrounded Regions](0130-surrounded-regions/README.md) | Medium | 2026-12-08 |
 | 1020 | [Number of Enclaves](1020-number-of-enclaves/README.md) | Medium | 2026-12-08 |
 | 1091 | [Shortest Path in Binary Matrix](1091-shortest-path-in-binary-matrix/README.md) | Medium | 2026-12-08 |
@@ -677,4 +697,3 @@
 | 0134 | [Gas Station](0134-gas-station/README.md) | Medium | 2026-12-07 |
 | 0213 | [House Robber II](0213-house-robber-ii/README.md) | Medium | 2026-12-06 |
 | 1137 | [N-th Tribonacci Number](1137-n-th-tribonacci-number/README.md) | Easy | 2026-12-04 |
-| 0342 | [Power of Four](0342-power-of-four/README.md) | Easy | 2026-12-03 |
